@@ -1,4 +1,4 @@
-Try to keep sorted, add any issue # to notes.
+This is not an exhaustive list but should give a rough idea of common problems. Anybody can extend this list but try to keep sorted and add notes why a game doesn't work or reference issues opened over it.
 
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
