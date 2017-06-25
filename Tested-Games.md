@@ -9,3 +9,4 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | Half-Life 2 | **Y** | nvidia-381-22 | @TingPing |
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA |
+| Zen Bound 2 | **Y** | | @feaneron |
