@@ -5,14 +5,14 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
-| Ballistic Overkill | **Partial** | amd | @sterbfly | Missing textures, probably missing S3TC ([#2](../issues/2))
+| Ballistic Overkill | **Partial** | amd | @sterbfly | Missing textures, probably missing S3TC ([#2](../../issues/2))
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | Hotline Miami | **Y** | amd | @sterbfly |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterbfly |
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA |
-| The Long Dark | **Partial** | amd | @sterbfly | Missing textures, probably missing S3TC ([#2](../issues/2))
-| Middle-Earth: Shadow of Mordor | **Partial** | nvidia-381-22 | @TingPing | Missing textures, probably missing S3TC ([#2](../issues/2))
-| Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd) | nvidia-381-22, amd | @TingPing (nvidia), @sterbfly (amd) | Not launching on AMD due to S3TC issue ([#2](../issues/2))
-| Streets of Rogue | **Y** | amd | @sterbfly | Lighting and texture issues that don't affect overall playability, probably S3TC-related ([#2](../issues/2)) 
+| The Long Dark | **Partial** | amd | @sterbfly | Missing textures, probably missing S3TC ([#2](../../issues/2))
+| Middle-Earth: Shadow of Mordor | **Partial** | nvidia-381-22 | @TingPing | Missing textures, probably missing S3TC ([#2](../../issues/2))
+| Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Partial** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterbfly (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../../issues/2)) <br> Missing textures on intel ([#2](../../issues/2))
+| Streets of Rogue | **Y** | amd | @sterbfly | Lighting and texture issues that don't affect overall playability, probably S3TC-related ([#2](../../issues/2)) 
 | Zen Bound 2 | **Y** | | @feaneron |
