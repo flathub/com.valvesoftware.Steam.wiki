@@ -9,6 +9,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | Goat Simulator | **Partial** | intel | @Exalm | Missing textures, probably missing S3TC ([#2](../../issues/2))
+| GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd | @ster |
 | Hotline Miami | **Y** | amd | @sterbfly |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterbfly |
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA |
