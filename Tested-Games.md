@@ -17,6 +17,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Middle-Earth: Shadow of Mordor | **Partial** | nvidia-381-22 | @TingPing | Missing textures, probably missing S3TC ([#2](../issues/2))
 | Serious Sam Fusion 2017 | **N** | amd | @sterbfly | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Partial** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterbfly (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2)) <br> Missing textures on intel ([#2](../issues/2))
-| Streets of Rogue | **Y** | amd | @sterbfly | Lighting and texture issues that don't affect overall playability, probably S3TC-related ([#2](../../issues/2)) 
-| Transistor | **N** | amd | @sterbfly | Appears to load properly, but the main menu is impossible to navigate through presumably due to the S3TC issue ([#2](../issues/2)) 
+| Streets of Rogue | **Y** | amd | @sterbfly | Possible issues with lighting and textures on 32-bit that don't affect overall playability due to S3TC issue ([#2](../../issues/2)) 
+| Transistor | **Y** | amd | @sterbfly | May not work properly on a 32-bit systems due to S3TC issue ([#2](../issues/2)) 
 | Zen Bound 2 | **Y** | | @feaneron |
