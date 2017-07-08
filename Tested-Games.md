@@ -7,6 +7,8 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
 | Ballistic Overkill | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
+| Borderlands 2 | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
+| Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | Goat Simulator | **Partial** | intel | @Exalm | Missing textures, probably missing S3TC ([#2](../issues/2))
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd | @ster |
