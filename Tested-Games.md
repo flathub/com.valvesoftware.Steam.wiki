@@ -22,5 +22,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Partial** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterdev (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2)) <br> Missing textures on intel ([#2](../issues/2))
 | SpeedRunners | **Y** | intel | @jjardon |
 | Streets of Rogue | **Y** | amd | @sterdev | Possible issues with lighting and textures on 32-bit that don't affect overall playability due to S3TC issue ([#2](../../issues/2)) 
+| Tomb Raider | **Y** (nvidia), **Partial** (intel) | nvidia-381-22, intel | @feaneron (nvidia, intel) | Missing textures on intel sometimes (possibly [#2](../issues/2))
 | Transistor | **Y** | amd | @sterdev | May not work properly on a 32-bit systems due to S3TC issue ([#2](../issues/2)) 
 | Zen Bound 2 | **Y** | | @feaneron |
