@@ -10,6 +10,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Borderlands 2 | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
+| Dustforce | **Y** | nvidia-381-22 | @mople71 |
 | Goat Simulator | **Partial** | intel | @Exalm | Missing textures, probably missing S3TC ([#2](../issues/2))
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd | @ster |
 | Grim Fandango remastered | **Partial** | amd | @nanonyme | Works fine in original rendering mode, remastered mode missing textures, most likely related to missing S3TC ([#2](../issues/2)) so playable, just looks old
@@ -22,6 +23,11 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Partial** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterdev (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2)) <br> Missing textures on intel ([#2](../issues/2))
 | SpeedRunners | **Y** | intel | @jjardon |
 | Streets of Rogue | **Y** | amd | @sterdev | Possible issues with lighting and textures on 32-bit that don't affect overall playability due to S3TC issue ([#2](../../issues/2)) 
+| Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
+| Team Fortress 2 | **Y** | nvidia-381-22 | @mople71 |
+| Terraria | **Y** | nvidia-381-22 | @mople71 |
 | Tomb Raider | **Y** (nvidia), **Partial** (intel) | nvidia-381-22, intel | @feaneron (nvidia, intel) | Missing textures on intel sometimes (possibly [#2](../issues/2))
 | Transistor | **Y** | amd | @sterdev | May not work properly on a 32-bit systems due to S3TC issue ([#2](../issues/2)) 
+| Unturned | **Y** | nvidia-381-22 | @mople71 |
+| World of Goo | **Y** | nvidia-381-22 | @mople71 |
 | Zen Bound 2 | **Y** | | @feaneron |
