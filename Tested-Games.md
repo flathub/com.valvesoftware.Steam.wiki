@@ -2,6 +2,8 @@ This is not an exhaustive list but should give a rough idea of common problems. 
 
 Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD users can just use `intel` and `amd` for now.
 
+**NOTE**: All issues related to S3TC *should* be solved with the latest updates now.
+
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
