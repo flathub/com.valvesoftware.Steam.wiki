@@ -13,7 +13,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
 | Goat Simulator | **Partial** | intel | @Exalm | Missing textures, probably missing S3TC ([#2](../issues/2))
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd | @ster |
-| Grim Fandango remastered | **Partial** | amd | @nanonyme | Works fine in original rendering mode, remastered mode missing textures, most likely related to missing S3TC ([#2](../issues/2)) so playable, just looks old
+| Grim Fandango remastered | **Yl** | amd | @nanonyme | 
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
