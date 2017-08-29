@@ -21,6 +21,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
 | The Long Dark | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
+| Ravenfield | **Y** | intel | @lexruee |
 | Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Partial** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterdev (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2)) <br> Missing textures on intel ([#2](../issues/2))
 | SpeedRunners | **Y** | intel | @jjardon |
