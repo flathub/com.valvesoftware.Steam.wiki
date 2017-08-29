@@ -15,7 +15,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
 | Goat Simulator | **Partial** | intel | @Exalm | Missing textures, probably missing S3TC ([#2](../issues/2))
-| GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd | @ster |
+| GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
