@@ -6,7 +6,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
-|Alien Isolation | **N** | amdgpu | gerry | Doesn't Open
+|Alien Isolation | **N** | amdgpu | gerry | `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
 |Amnesia: A Machine for Pigs | **Y** | amdgpu | gerry | Perfect
 |Amnesia: The Dark Descent | **Y** | amdgpu | gerry | Perfect
 |Arma 3 | **Y** | amdgpu | gerry | Perfect
