@@ -6,17 +6,17 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
-|Alien Isolation | **N** | amdgpu | gerry | `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
+|Alien Isolation | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
 |Amnesia: A Machine for Pigs | **Y** | amdgpu | gerry | Perfect
 |Amnesia: The Dark Descent | **Y** | amdgpu | gerry | Perfect
 |Arma 3 | **Y** | amdgpu | gerry | Perfect
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
-| Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open
-| Awesomenauts | **N** | amdgpu | gerry | Doesn't Open
+| Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open `Error in ./Audiosurf2.x86_64': munmap_chunk(): invalid pointer: 0x00007f5dfdd8ef40`
+| Awesomenauts | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Badland | **Y** | amdgpu | gerry | Perfect
 | Ballistic Overkill | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
 | Bastion | **Y** | amdgpu | gerry | Perfect
-| Battleblock Theater | **N** | amdgpu | gerry | Doesn't Open
+| Battleblock Theater | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libsteam_api.so: cannot open shared object file: No such file or directory`
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
 | The Binding of Isaac: Rebirth | **Y** | amdgpu | gerry | Perfect
 | Black Mesa | **Y** | amdgpu | gerry | Perfect
@@ -26,12 +26,12 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Borderlands 2 | **Partial** | amdgpu | gerry | Crashes at checking for game updates part of game load up. Offline Perfect
 | Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Broforce | **Y** | intel | @lexruee |
-| Broforce | **N** | amdgpu | gerry | Doesn't Open
+| Broforce | **N** | amdgpu | gerry | Doesn't Open `Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520`
 | The Cave | **Y** | amdgpu | gerry | Perfect
-| Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open
-| Cities: Skylines | **N** | amdgpu | gerry | Doesn't Open
+| Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
+| Cities: Skylines | **N** | amdgpu | gerry | Doesn't Open `*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***`
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
-| ClusterTruck | **N** | amdgpu | gerry | Doesn't Open
+| ClusterTruck | **N** | amdgpu | gerry | Doesn't Open `*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***`
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
 | CS:GO | **Y** | amdgpu | gerry | Perfect
 | Crusader Kings II | **Y** | amdgpu | gerry | Perfect
@@ -46,13 +46,13 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
 | Empire: Total War | **Partial** | amdgpu | gerry | Everything is fine but fonts aren't legible
 | Europa Universalis IV | **Y** | amdgpu | gerry | Perfect
-| Faeria | **N** | amdgpu | gerry | Doesn't Open
+| Faeria | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | FTL: Faster Than Light | **Y** | amdgpu | gerry | Perfect
 | GRID Autosport | **Y** | amdgpu | gerry | Perfect
 | Goat Simulator | **Partial** | intel | @Exalm | Missing textures, probably missing S3TC ([#2](../issues/2))
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
-| Grow Home | **N** | amdgpu | gerry | Doesn't Open
+| Grow Home | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Half Life 2 | **Y** | amdgpu | gerry | Perfect
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
 | Hotline Miami | **Y** | amd | @sterdev |
