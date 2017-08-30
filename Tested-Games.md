@@ -6,17 +6,55 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
+|Alien Isolation | **N** | amdgpu | gerry | Doesn't Open
+|Amnesia: A Machine for Pigs | **Y** | amdgpu | gerry | Perfect
+|Amnesia: The Dark Descent | **Y** | amdgpu | gerry | Perfect
+|Arma 3 | **Y** | amdgpu | gerry | Perfect
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
+| Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open
+| Awesomenauts | **N** | amdgpu | gerry | Doesn't Open
+| Badland | **Y** | amdgpu | gerry | Perfect
 | Ballistic Overkill | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
+| Bastion | **Y** | amdgpu | gerry | Perfect
+| Battleblock Theater | **N** | amdgpu | gerry | Doesn't Open
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
+| The Binding of Isaac: Rebirth | **Y** | amdgpu | gerry | Perfect
+| Black Mesa | **Y** | amdgpu | gerry | Perfect
+| Blaze Rush | **Y** | amdgpu | gerry | Perfect
+| Bioshock Infinite | **Partial** | amdgpu | gerry | Game loads but fps is unplayable.
 | Borderlands 2 | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
+| Borderlands 2 | **Partial** | amdgpu | gerry | Crashes at checking for game updates part of game load up. Offline Perfect
 | Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Broforce | **Y** | intel | @lexruee |
+| Broforce | **N** | amdgpu | gerry | Doesn't Open
+| The Cave | **Y** | amdgpu | gerry | Perfect
+| Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open
+| Cities: Skylines | **N** | amdgpu | gerry | Doesn't Open
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
+| ClusterTruck | **N** | amdgpu | gerry | Doesn't Open
+| Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
+| CS:GO | **Y** | amdgpu | gerry | Perfect
+| Crusader Kings II | **Y** | amdgpu | gerry | Perfect
+| Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
+| Deus Ex: Mankind Divided | **Y** | amdgpu | gerry | Perfect
+| DiRT Rally | **Y** | amdgpu | gerry | Perfect
+| Divinity: Original Sin | **Partial** | amdgpu | gerry | It works but requires hacks regardless of flatpak or not. Might be wise to ignore testing this.
+| Don't Starve | **Y** | amdgpu | gerry | Perfect
+| Door Kickers | **Y** | amdgpu | gerry | Perfect
+| Dota 2 | **Y** | amdgpu | gerry | Perfect
+| Dying Light | **N** | amdgpu | gerry | Seems broken on amdgpu regardless.
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
+| Empire: Total War | **Partial** | amdgpu | gerry | Everything is fine but fonts aren't legible
+| Europa Universalis IV | **Y** | amdgpu | gerry | Perfect
+| Faeria | **N** | amdgpu | gerry | Doesn't Open
+| FTL: Faster Than Light | **Y** | amdgpu | gerry | Perfect
+| GRID Autosport | **Y** | amdgpu | gerry | Perfect
 | Goat Simulator | **Partial** | intel | @Exalm | Missing textures, probably missing S3TC ([#2](../issues/2))
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
+| Grow Home | **N** | amdgpu | gerry | Doesn't Open
+| Half Life 2 | **Y** | amdgpu | gerry | Perfect
+| Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
