@@ -30,6 +30,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | The Cave | **Y** | amdgpu | gerry | Perfect
 | Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | Cities: Skylines | **N** | amdgpu | gerry | Doesn't Open `*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***`
+| Civilization V | **Partial** | intel | @jurf | No text in menu
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open `*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***`
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
