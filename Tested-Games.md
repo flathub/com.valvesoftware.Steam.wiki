@@ -26,10 +26,10 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Borderlands 2 | **Partial** | amdgpu | gerry | Crashes at checking for game updates part of game load up. Offline Perfect
 | Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Broforce | **Y** | intel | @lexruee |
-| Broforce | **N** | amdgpu | gerry | Doesn't Open `Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520`
+| Broforce | **N** | amdgpu | gerry | Doesn't Open ``Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520``
 | The Cave | **Y** | amdgpu | gerry | Perfect
 | Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
-| Cities: Skylines | **N** | amdgpu | gerry | Doesn't Open `*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***`
+| Cities: Skylines | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***``
 | Civilization V | **Partial** | intel | @jurf | No text in menu
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open `*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***`
