@@ -15,7 +15,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Awesomenauts | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Badland | **Y** | amdgpu | gerry | Perfect
 | Ballistic Overkill | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
-| Bastion | **Y** | amdgpu | gerry | Perfect
+| Bastion | **Y** | amdgpu, intel | gerry, @jurf |
 | Battleblock Theater | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libsteam_api.so: cannot open shared object file: No such file or directory`
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
 | The Binding of Isaac: Rebirth | **Y** | amdgpu | gerry | Perfect
@@ -30,7 +30,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | The Cave | **Y** | amdgpu | gerry | Perfect
 | Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | Cities: Skylines | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***``
-| Civilization V | **Partial** | intel | @jurf | No text in menu
+| Civilization V | **Partial** | intel | @jurf | No text in GUI
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***``
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
@@ -54,13 +54,16 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
 | Grow Home | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
-| Half Life 2 | **Y** | amdgpu | gerry | Perfect
+| Half-Life | **Y** | intel | @jurf |
+| Half-Life 2 | **Y** | amdgpu | gerry | Perfect
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
+| LUFTRAUSERS | **Y** | intel | @jurf |
 | The Long Dark | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
+| Nuclear Throne | **Y** | intel | @jurf |
 | Paper, Please | **Y** | intel | @lollofra | Perfect
 | Ravenfield | **Y** | intel | @lexruee |
 | Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
@@ -68,10 +71,12 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | SpeedRunners | **Y** | intel | @jjardon |
 | Streets of Rogue | **Y** | amd | @sterdev | Possible issues with lighting and textures on 32-bit that don't affect overall playability due to S3TC issue ([#2](../../issues/2)) 
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
+| Super Time Force Ultra | **Y** | intel | @jurf |
 | Team Fortress 2 | **Y** | nvidia-381-22 | @mople71 |
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
+| Thomas Was Alone | **Y** | intel | @jurf |
 | Tomb Raider | **Y** (nvidia), **Partial** (intel) | nvidia-381-22, intel | @feaneron (nvidia, intel) | Missing textures on intel sometimes (possibly [#2](../issues/2))
 | Transistor | **Y** | amd | @sterdev | May not work properly on a 32-bit systems due to S3TC issue ([#2](../issues/2)) 
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
-| World of Goo | **Y** | nvidia-381-22 | @mople71 |
+| World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
 | Zen Bound 2 | **Y** | | @feaneron |
