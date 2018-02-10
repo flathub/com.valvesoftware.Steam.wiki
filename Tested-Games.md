@@ -68,6 +68,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Portal | **Y** | intel | @Exalm | Perfect
 | Portal 2 | **N** | intel | @Exalm | Crash when starting any level ([#62](../../issues/62)), severe sound stuttering in menu([#64](../../issues/64)), empty resolution list ([#63](../../issues/63))
 | Ravenfield | **Y** | intel | @lexruee |
+| Rocket League | **Y** | amdgpu | @verbumfeit |
 | Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Partial** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterdev (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2)) <br> Missing textures on intel ([#2](../issues/2))
 | SpeedRunners | **Y** | intel | @jjardon |
