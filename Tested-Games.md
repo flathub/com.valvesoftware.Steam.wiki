@@ -59,6 +59,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
+| Keep talking and ... | **Y** | nvidia-387.22 | @Clind99 | Perfect 
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
 | LUFTRAUSERS | **Y** | intel | @jurf |
 | The Long Dark | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
@@ -67,6 +68,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Paper, Please | **Y** | intel | @lollofra | Perfect
 | Portal | **Y** | intel | @Exalm | Perfect
 | Portal 2 | **N** | intel | @Exalm | Crash when starting any level ([#62](../../issues/62)), severe sound stuttering in menu([#64](../../issues/64)), empty resolution list ([#63](../../issues/63))
+| Portal 2 | **Y** | nvidia-387.22 | @Clind99 | Minor display bug in some menu writings and on-screen keys indications 
 | Ravenfield | **Y** | intel | @lexruee |
 | Revenge of the Titans | **N** | any | @Alexander-Wilms | java.lang.UnsatisfiedLinkError: /home/[...]/steamapps/common/Revenge of the Titans/lib/i386/libawt_xawt.so: libXext.so.6: cannot open shared object file: No such file or directory
 | Rocket League | **Y** | amdgpu | @verbumfeit |
