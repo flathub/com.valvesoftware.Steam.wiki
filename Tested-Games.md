@@ -60,6 +60,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Keep talking and ... | **Y** | nvidia-387.22 | @Clind99 | Perfect 
+| LIMBO | **Y** | intel | @cheese |Perfect 
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
 | LUFTRAUSERS | **Y** | intel | @jurf |
 | The Long Dark | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
