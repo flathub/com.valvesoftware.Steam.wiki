@@ -24,6 +24,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Bioshock Infinite | **Partial** | amdgpu | gerry | Game loads but fps is unplayable.
 | Borderlands 2 | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Borderlands 2 | **Partial** | amdgpu | gerry | Crashes at checking for game updates part of game load up. Offline Perfect
+| Borderlands 2 | **Y** | nvidia-387.22 | @Clind99 | Perfect
 | Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Broforce | **Y** | intel | @lexruee |
 | Broforce | **N** | amdgpu | gerry | Doesn't Open ``Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520``
