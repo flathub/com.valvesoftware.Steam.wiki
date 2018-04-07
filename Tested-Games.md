@@ -35,7 +35,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***``
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
-| CS:GO | **Y** | amdgpu | gerry | Perfect
+| CS:GO | **Y** | amdgpu, intel | gerry (amdgpu), ernestask (intel) | Perfect
 | Crusader Kings II | **Y** | amdgpu | gerry | Perfect
 | Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
 | Deus Ex: Mankind Divided | **Y** | amdgpu | gerry | Perfect
@@ -75,7 +75,8 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Revenge of the Titans | **N** | any | @Alexander-Wilms | java.lang.UnsatisfiedLinkError: /home/[...]/steamapps/common/Revenge of the Titans/lib/i386/libawt_xawt.so: libXext.so.6: cannot open shared object file: No such file or directory
 | Rocket League | **Y** | amdgpu | @verbumfeit |
 | Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
-| Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Partial** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterdev (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2)) <br> Missing textures on intel ([#2](../issues/2))
+| Skullgirls | **Y** | intel | ernestask |
+| Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterdev (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2))
 | SpeedRunners | **Y** | intel | @jjardon |
 | Streets of Rogue | **Y** | amd | @sterdev | Possible issues with lighting and textures on 32-bit that don't affect overall playability due to S3TC issue ([#2](../../issues/2)) 
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
