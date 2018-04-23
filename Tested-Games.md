@@ -73,6 +73,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Portal 2 | **Y** | nvidia-387.22 | @Clind99 | Minor display bug in some menu writings and on-screen keys indications 
 | Ravenfield | **Y** | intel | @lexruee |
 | Revenge of the Titans | **N** | any | @Alexander-Wilms | java.lang.UnsatisfiedLinkError: /home/[...]/steamapps/common/Revenge of the Titans/lib/i386/libawt_xawt.so: libXext.so.6: cannot open shared object file: No such file or directory
+| Rise of the Tomb Raider | **N** | amdgpu | @Ozymandias117 | Requires Mesa 17.3.5 or newer
 | Rocket League | **Y** | amdgpu | @verbumfeit |
 | Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
 | Skullgirls | **Y** | intel | ernestask |
