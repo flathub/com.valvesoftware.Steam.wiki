@@ -79,6 +79,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Skullgirls | **Y** | intel | ernestask |
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterdev (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2))
 | SpeedRunners | **Y** | intel | @jjardon |
+| Stellaris | **Y** | intel | @dal00 | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/)
 | Streets of Rogue | **Y** | amd | @sterdev | Possible issues with lighting and textures on 32-bit that don't affect overall playability due to S3TC issue ([#2](../../issues/2)) 
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
 | Super Time Force Ultra | **Y** | intel | @jurf |
