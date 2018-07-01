@@ -15,7 +15,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Awesomenauts | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Badland | **Y** | amdgpu | gerry | Perfect
 | Ballistic Overkill | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
-| Bastion | **Y**, **Partial** (nvidia) | amdgpu, intel, nvidia | gerry, @jurf | No sound (can't access alsa-pulse.conf)
+| Bastion | **Y**, **Partial** (nvidia) | amdgpu, intel, nvidia | gerry, @jurf, Pshemas | No sound (can't access alsa-pulse.conf)
 | Battleblock Theater | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libsteam_api.so: cannot open shared object file: No such file or directory`
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
 | The Binding of Isaac: Rebirth | **Y** | amdgpu | gerry | Perfect
