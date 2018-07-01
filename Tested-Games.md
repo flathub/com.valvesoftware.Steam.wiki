@@ -15,7 +15,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Awesomenauts | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Badland | **Y** | amdgpu | gerry | Perfect
 | Ballistic Overkill | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
-| Bastion | **Y** | amdgpu, intel | gerry, @jurf |
+| Bastion | **Y**, **Partial** (nvidia) | amdgpu, intel, nvidia | gerry, @jurf | No sound (can't access alsa-pulse.conf)
 | Battleblock Theater | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libsteam_api.so: cannot open shared object file: No such file or directory`
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
 | The Binding of Isaac: Rebirth | **Y** | amdgpu | gerry | Perfect
@@ -30,7 +30,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Broforce | **N** | amdgpu | gerry | Doesn't Open ``Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520``
 | The Cave | **Y** | amdgpu | gerry | Perfect
 | Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
-| Cities: Skylines | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***``
+| Cities: Skylines | **N**,  **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry | Doesn't Open ``*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***``
 | Civilization V | **Partial** | intel | @jurf, @cheese | No text in GUI. (No text at fisrt run. Text appears since second run. @cheese)
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***``
@@ -44,7 +44,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Don't Starve | **Y** | amdgpu | gerry | Perfect
 | Door Kickers | **Y** | amdgpu | gerry | Perfect
 | Dota 2 | **Y** | amdgpu | gerry | Perfect
-| Dying Light | **N** | amdgpu | gerry | Seems broken on amdgpu regardless.
+| Dying Light | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Seems broken on amdgpu regardless.
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
 | Empire: Total War | **Partial** | amdgpu | gerry | Everything is fine but fonts aren't legible
 | Europa Universalis IV | **Y** | amdgpu | gerry | Perfect
