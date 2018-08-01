@@ -1,5 +1,5 @@
 ## I don't have any bluetooth support for my Steam Controller
-For now bluetooth support isn't available by default. See https://github.com/flathub/com.valvesoftware.Steam/issues/89.
+For now bluetooth support isn't available by default. See (#88)[https://github.com/flathub/com.valvesoftware.Steam/issues/89].
 You can manually enable it through sudo flatpak override --allow=bluetooth com.valvesoftware.Steam. Note that this requires a very new version of Flatpak and running this command in Flatpak 0.10.2 or older will most likely prevent Steam from starting at all.
 
 ## I'm having strange library loading issues
