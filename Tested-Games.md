@@ -91,6 +91,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Tomb Raider | **Y** (nvidia), **Partial** (intel) | nvidia-381-22, intel | @feaneron (nvidia, intel) | Missing textures on intel sometimes (possibly [#2](../issues/2))
 | Torchlight 2 | **N** | amdgpu | @pshpsh | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
 | Transistor | **Y** | amd | @sterdev | May not work properly on a 32-bit systems due to S3TC issue ([#2](../issues/2)) 
+| Turmoil | **Y** | intel | @jjardon |
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
 | Xcom 2 | **Y** | nvidia-381-22 | @sousuke88 | Perfect
