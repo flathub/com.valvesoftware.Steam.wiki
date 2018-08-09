@@ -18,4 +18,4 @@ First of all, make sure you're running Flatpak 0.9.99 or later. If you're not, y
 ## I can't see any notifications
 Notifications are disabled by default but support is built in. You can enable them locally through
 
-    sudo flatpak override --talk=org.freedesktop.Notifications com.valvesoftware.Steam
+    sudo flatpak override --talk-name=org.freedesktop.Notifications com.valvesoftware.Steam
