@@ -19,3 +19,9 @@ First of all, make sure you're running Flatpak 0.9.99 or later. If you're not, y
 Notifications are disabled by default but support is built in. You can enable them locally through
 
     sudo flatpak override --talk-name=org.freedesktop.Notifications com.valvesoftware.Steam
+
+## I can't run my games anymore
+Some new versions enabled shader cache to run the games faster, see some related issues in [#130](https://github.com/flathub/com.valvesoftware.Steam/issues/130).
+Try to run with:
+
+    flatpak run --env=MESA_GLSL_CACHE_DISABLE=true com.valvesoftware.Steam
