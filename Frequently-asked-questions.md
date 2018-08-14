@@ -1,3 +1,6 @@
+## lib.so.6 cannot be found
+This is caused by Steam app having been installed by something that doesn't correctly follow dependencies and install runtime extensions. If you installed through command-line, update Flatpak and run flatpak update to fix the issue. If you were using some GUI, report a bug against that GUI.
+
 ## I got my Flatpak application into a bad shape and want to start from scratch
 To reset steam for a clean install and settings try:
 
