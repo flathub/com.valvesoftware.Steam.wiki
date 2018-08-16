@@ -33,3 +33,6 @@ It can be manually disabled through:
 The cache can be re-enabled through:
 
     flatpak run --env=MESA_GLSL_CACHE_DISABLE= com.valvesoftware.Steam
+
+## brap: Can't make symlink at $HOME/...
+Symlinks in home directory are not supported. See https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue
