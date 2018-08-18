@@ -66,6 +66,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | LUFTRAUSERS | **Y** | intel | @jurf |
 | The Long Dark | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
+| Mini Metro | **Y** | nvidia-396-51 | @Amosar | You need to change the path of the game executable ([#136](https://github.com/flathub/com.valvesoftware.Steam/issues/136))
 | Nuclear Throne | **Y** | intel | @jurf |
 | Outland | **Y** | intel | @jjardon |
 | Paper, Please | **Y** | intel | @lollofra | Perfect
