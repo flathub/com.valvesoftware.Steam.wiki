@@ -24,15 +24,12 @@ Notifications are disabled by default but support is built in. You can enable th
     sudo flatpak override --talk-name=org.freedesktop.Notifications com.valvesoftware.Steam
 
 ## I can't run my games anymore/my games are slow
-Some new versions enabled shader cache to run the games faster, see some related issues in [#130](https://github.com/flathub/com.valvesoftware.Steam/issues/130). It is currently disabled by default
+Some new versions enabled shader cache to run the games faster, see some related issues in [#130](https://github.com/flathub/com.valvesoftware.Steam/issues/130)
 
 It can be manually disabled through:
 
     flatpak run --env=MESA_GLSL_CACHE_DISABLE=true com.valvesoftware.Steam
 
-The cache can be re-enabled through:
-
-    flatpak run --env=MESA_GLSL_CACHE_DISABLE= com.valvesoftware.Steam
 
 ## brap: Can't make symlink at $HOME/...
 Symlinks in home directory are not supported. See https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue
