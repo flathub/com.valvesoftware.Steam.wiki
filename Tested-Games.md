@@ -69,6 +69,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
 | Nuclear Throne | **Y** | intel | @jurf |
 | Outland | **Y** | intel | @jjardon |
+| Overcooked! 2 | **Y** | intel | @jjardon |
 | Paper, Please | **Y** | intel | @lollofra | Perfect
 | Portal | **Y** | intel | @Exalm | Perfect
 | Portal 2 | **N** | intel | @Exalm | Crash when starting any level ([#62](../../issues/62)), severe sound stuttering in menu([#64](../../issues/64)), empty resolution list ([#63](../../issues/63))
