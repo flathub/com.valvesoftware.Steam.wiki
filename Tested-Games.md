@@ -97,4 +97,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
 | Xcom 2 | **Y** | nvidia-381-22 | @sousuke88 | Perfect
+| Yooka-Laylee | **Y** | intel | @jjardon |
 | Zen Bound 2 | **Y** | | @feaneron |
