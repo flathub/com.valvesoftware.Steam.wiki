@@ -33,3 +33,7 @@ It can be manually disabled through:
 
 ## brap: Can't make symlink at $HOME/...
 Symlinks in home directory are not supported. See https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue
+
+## Numbers don't look properly localized in Steam
+There's a hardcoded LC_NUMERIC=C. See https://github.com/flathub/com.valvesoftware.Steam/issues/62
+If you find out the crashes no longer happen with described locales, comment on the case and we workaround might get removed given sufficient testing
