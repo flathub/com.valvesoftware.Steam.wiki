@@ -6,6 +6,9 @@ To reset steam for a clean install and settings try:
 
     flatpak run com.valvesoftware.Steam --reset
 
+## My controller isn't recognized at all
+Most controllers require udev rules installed on the host to be usable. The Flatpak application doesn't have permissions to install udev rules in appropriate locations and udev rules shipped by Steam may also be insufficient without distribution customizations. See discussion in https://github.com/flathub/com.valvesoftware.Steam/issues/8 on locating good udev rules for your system
+
 ## I don't have any bluetooth support for my Steam Controller
 For now bluetooth support isn't available by default. See [#88](https://github.com/flathub/com.valvesoftware.Steam/issues/89)
 
