@@ -8,5 +8,6 @@ flatpak override --no-filesystem=xdg-music com.valvesoftware.Steam
 flatpak override --no-filesystem=xdg-pictures com.valvesoftware.Steam 
 
 ## Steam has too wide access to my devices!!!
-flatpak override --no-device=all com.valvesoftware.Steam 
+flatpak override --no-device=all com.valvesoftware.Steam
+
 flatpak override --device=dri com.valvesoftware.Steam 
