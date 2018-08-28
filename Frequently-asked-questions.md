@@ -11,7 +11,7 @@ For now bluetooth support isn't available by default. See [#88](https://github.c
 
 You can manually enable it through 
 
-    sudo flatpak override --allow=bluetooth com.valvesoftware.Steam.
+    flatpak --user override --allow=bluetooth com.valvesoftware.Steam.
 
 Note that this requires a very new version of Flatpak and running this command in Flatpak 0.10.2 or older will most likely prevent Steam from starting at all.
 
@@ -21,7 +21,7 @@ First of all, make sure you're running Flatpak 0.9.99 or later. If you're not, y
 ## I can't see any notifications
 Notifications are disabled by default but support is built in. You can enable them locally through
 
-    sudo flatpak override --talk-name=org.freedesktop.Notifications com.valvesoftware.Steam
+    flatpak --user override --talk-name=org.freedesktop.Notifications com.valvesoftware.Steam
 
 ## I can't run my games anymore/my games are slow
 Some new versions enabled shader cache to run the games faster, see some related issues in [#130](https://github.com/flathub/com.valvesoftware.Steam/issues/130)
@@ -37,3 +37,6 @@ Symlinks in home directory are not supported. See https://github.com/flatpak/fla
 ## Numbers don't look properly localized in Steam
 There's a hardcoded LC_NUMERIC=C. See https://github.com/flathub/com.valvesoftware.Steam/issues/62
 If you find out the crashes no longer happen with described locales, comment on the case and we workaround might get removed given sufficient testing
+
+## I messed up Steam app with overrides and now it won't start
+User overrides are stored in ~/.local/share/flatpak/overrides/
