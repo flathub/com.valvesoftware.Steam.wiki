@@ -7,5 +7,6 @@ flatpak override --no-filesystem=xdg-music com.valvesoftware.Steam
 ## Steam should not have access to my pictures 
 flatpak override --no-filesystem=xdg-pictures com.valvesoftware.Steam 
 
-## Dbus hardening
-Currently Steam has way too wide access on Dbus. See https://github.com/flathub/com.valvesoftware.Steam/issues/188
+## Steam has too wide access to my devices!!!
+flatpak override --no-device=all com.valvesoftware.Steam 
+flatpak override --device=dri com.valvesoftware.Steam 
