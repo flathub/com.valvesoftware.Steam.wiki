@@ -8,6 +8,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
 |[Grand Theft Auto III](https://store.steampowered.com/app/12100)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
-|[Titan Souls](https://store.steampowered.com/app/297130/)|**Y**|Intel| @Alexander-Wilms | |
+|[Titan Souls](https://store.steampowered.com/app/297130)|**Y**|Intel| @Alexander-Wilms | |
+|[Left 4 Dead](https://store.steampowered.com/app/500)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 
 </div>
