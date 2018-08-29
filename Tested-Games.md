@@ -39,7 +39,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | CS:GO | **Y** | amdgpu, intel | gerry (amdgpu), ernestask (intel) | Perfect
 | Crusader Kings II | **Y** | amdgpu | gerry | Perfect
 | Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
-| Deus Ex: Mankind Divided | **Y** | amdgpu | gerry | Perfect
+| Deus Ex: Mankind Divided | **Y**, **Y** | amdgpu, nvidia-390-77 | gerry, Pshemas | Perfect
 | DiRT Rally | **Y** | amdgpu | gerry | Perfect
 | Divinity: Original Sin | **Partial** | amdgpu | gerry | It works but requires hacks regardless of flatpak or not. Might be wise to ignore testing this.
 | Don't Starve | **Y** | amdgpu | gerry | Perfect
@@ -59,6 +59,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Half-Life | **Y** | intel | @jurf |
 | Half-Life 2 | **Y** | amdgpu | gerry | Perfect
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
+| Invisible Inc. | **Y** | nvidia-390-77 | Pshemas | 
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Keep talking and ... | **Y** | nvidia-387.22 | @Clind99 | Perfect 
@@ -66,6 +67,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
 | LUFTRAUSERS | **Y** | intel | @jurf |
 | The Long Dark | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
+| MadMax | **Y** | nvidia-390-77 | Pshemas | Vulkan version works too.
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
 | Nuclear Throne | **Y** | intel | @jurf |
@@ -78,7 +80,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Ravenfield | **Y** | intel | @lexruee |
 | Revenge of the Titans | **N** | any | @Alexander-Wilms | java.lang.UnsatisfiedLinkError: /home/[...]/steamapps/common/Revenge of the Titans/lib/i386/libawt_xawt.so: libXext.so.6: cannot open shared object file: No such file or directory |
 | Rimworld | **Y** | amdgpu | @EspadaV8 |  |
-| Rise of the Tomb Raider | **Partial** | amdgpu | @Ozymandias117 | Requirements list Mesa 17.3.5 or newer. Does not start with default runtime. Adding org.freedesktop.Platform.GL.default runs, but slowly and with lighting glitches
+| Rise of the Tomb Raider | **Partial**, **Y** (nvidia) | amdgpu, nvidia-390-77 | @Ozymandias117, Pshemas | Requirements list Mesa 17.3.5 or newer. Does not start with default runtime. Adding org.freedesktop.Platform.GL.default runs, but slowly and with lighting glitches
 | Rocket League | **Y** | amdgpu | @verbumfeit |
 | Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
 | Skullgirls | **Y** | intel | ernestask |
