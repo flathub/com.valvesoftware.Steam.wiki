@@ -88,7 +88,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Team Fortress 2 | **Y** | nvidia-381-22 | @mople71 |
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
 | Thomas Was Alone | **Y** | intel | @jurf |
-| Tomb Raider | **Y** (nvidia), **Partial** (intel) | nvidia-381-22, intel | @feaneron (nvidia, intel) | Missing textures on intel sometimes (possibly [#2](../issues/2))
+| Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
 | Torchlight 2 | **N** | amdgpu | @pshpsh | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
 | Turmoil | **Y** | intel | @jjardon |
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
