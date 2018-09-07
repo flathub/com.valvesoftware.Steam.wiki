@@ -2,8 +2,6 @@ This is not an exhaustive list but should give a rough idea of common problems. 
 
 Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD users can just use `intel` and `amd` for now.
 
-**NOTE**: All issues related to S3TC *should* be solved with the latest updates now.
-
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
 |Alien Isolation | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Doesn't Open `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
@@ -14,7 +12,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open `Error in ./Audiosurf2.x86_64': munmap_chunk(): invalid pointer: 0x00007f5dfdd8ef40`
 | Awesomenauts | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Badland | **Y** | amdgpu | gerry | Perfect
-| Ballistic Overkill | **Partial**,**Y**(nvidia) | amd, nvidia-396-51 | @sterdev,@Amosar | Missing textures, probably missing S3TC ([#2](../issues/2)), (nvidia) no issue
+| Ballistic Overkill | **Y**(nvidia) | nvidia-396-51 | @Amosar | (nvidia) no issue
 | Bastion | **Y**, **Y** (nvidia) | amdgpu, intel, nvidia | gerry, @jurf, Pshemas | 
 | Battle Chasers: Nightwar | **Y** | nvidia-390-77 | Pshemas |
 | Battleblock Theater | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libsteam_api.so: cannot open shared object file: No such file or directory`
@@ -52,7 +50,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Faeria | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | FTL: Faster Than Light | **Y** | amdgpu | gerry | Perfect
 | GRID Autosport | **Y** | amdgpu | gerry | Perfect
-| Goat Simulator | **Partial** | intel | @Exalm | Missing textures, probably missing S3TC ([#2](../issues/2))
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
 | Grow Home | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
@@ -66,7 +63,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | LIMBO | **Y** | intel | @cheese |Perfect 
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
 | LUFTRAUSERS | **Y** | intel | @jurf |
-| The Long Dark | **Partial** | amd | @sterdev | Missing textures, probably missing S3TC ([#2](../issues/2))
 | MadMax | **Y** | nvidia-390-77 | Pshemas | Vulkan version works too.
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
@@ -84,10 +80,9 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Rocket League | **Y** | amdgpu | @verbumfeit |
 | Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
 | Skullgirls | **Y** | intel | ernestask |
-| Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **N** (amd), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @sterdev (amd), @ernestask (intel) | Not launching on AMD due to S3TC issue ([#2](../issues/2))
+| Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
 | SpeedRunners | **Y** | intel | @jjardon |
 | Stellaris | **Y** | intel | @dal00 | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/)
-| Streets of Rogue | **Y** | amd | @sterdev | Possible issues with lighting and textures on 32-bit that don't affect overall playability due to S3TC issue ([#2](../../issues/2)) 
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
 | Super Time Force Ultra | **Y** | intel | @jurf |
 | Team Fortress 2 | **Y** | nvidia-381-22 | @mople71 |
@@ -95,7 +90,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Thomas Was Alone | **Y** | intel | @jurf |
 | Tomb Raider | **Y** (nvidia), **Partial** (intel) | nvidia-381-22, intel | @feaneron (nvidia, intel) | Missing textures on intel sometimes (possibly [#2](../issues/2))
 | Torchlight 2 | **N** | amdgpu | @pshpsh | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
-| Transistor | **Y** | amd | @sterdev | May not work properly on a 32-bit systems due to S3TC issue ([#2](../issues/2)) 
 | Turmoil | **Y** | intel | @jjardon |
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
