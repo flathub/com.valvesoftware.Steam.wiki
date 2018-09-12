@@ -10,5 +10,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Grand Theft Auto III](https://store.steampowered.com/app/12100)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Titan Souls](https://store.steampowered.com/app/297130)|**Y**|Intel| @Alexander-Wilms | |
 |[Left 4 Dead](https://store.steampowered.com/app/500)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
-|WH40K: Dawn of War: Soulstorm|**Y**|Nvidia| Pshemas| Perfect|
+|[Warhammer 40,000: Dawn of War - Soulstorm](https://store.steampowered.com/app/9450/Warhammer_40000_Dawn_of_War__Soulstorm/)|**Y**|Nvidia| @Pshemas| Perfect|
 </div>
