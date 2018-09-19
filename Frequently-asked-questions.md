@@ -1,6 +1,8 @@
 ## glXChooseVisual failed
 If you're using nVidia, this may mean Flatpak is running userspace drivers that are incompatible with your host installation. The first this to try is to do "flatpak update" in terminal.
 
+Beta nVidia driver versions are currently not packaged. If there's a stable package version that hasn't been packaged, please contact @TingPing. If you really need beta drivers, see https://blog.tingping.se/2018/08/26/flatpak-host-extensions.html
+
 ## lib.so.6 cannot be found
 This is caused by Steam app having been installed by something that doesn't correctly follow dependencies and install runtime extensions. If you installed through command-line, update Flatpak and run flatpak update to fix the issue. If you were using some GUI, report a bug against that GUI.
 
