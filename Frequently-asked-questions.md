@@ -1,5 +1,5 @@
 ## glXChooseVisual failed
-If you're using nVidia, this may mean Flatpak is running userspace drivers that are incompatible with your host installation. The first this to try is to do "flatpak update" in terminal.
+If you're using nVidia, this may mean Flatpak is running userspace drivers that are incompatible with your host installation. The first this to try is to do `flatpak update` in terminal.
 
 Beta nVidia driver versions are currently not packaged. If there's a stable package version that hasn't been packaged, please open an issue on [freedesktop-sdk-images](https://github.com/flatpak/freedesktop-sdk-images). If you really need beta drivers, see https://blog.tingping.se/2018/08/26/flatpak-host-extensions.html
 
