@@ -55,6 +55,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Grow Home | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Half-Life | **Y** | intel | @jurf |
 | Half-Life 2 | **Y** | amdgpu | gerry | Perfect
+| Hearts of Iron IV | **Y** | amdgpu | sat3ll |
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
 | Invisible Inc. | **Y** | nvidia-390-77 | Pshemas | 
 | Hotline Miami | **Y** | amd | @sterdev |
@@ -77,18 +78,22 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Rimworld | **Y** | amdgpu | @EspadaV8 |  |
 | Rise of the Tomb Raider | **Partial**, **Y** (nvidia) | amdgpu, nvidia-390-77 | @Ozymandias117, Pshemas | Requirements list Mesa 17.3.5 or newer. Does not start with default runtime. Adding org.freedesktop.Platform.GL.default runs, but slowly and with lighting glitches
 | Rocket League | **Y** | amdgpu | @verbumfeit |
-| Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14)) 
+| Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14))
+| Shank | **Y** | amdgpu | sat3ll |
 | Skullgirls | **Y** | intel | ernestask |
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
 | SpeedRunners | **Y** | intel | @jjardon |
 | Stellaris | **Y** | intel | @dal00 | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/)
+| Sunless Sea | **Y** | amdgpu | sat3ll |
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
 | Super Time Force Ultra | **Y** | intel | @jurf |
 | Team Fortress 2 | **Y** | nvidia-381-22 | @mople71 |
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
+| The Talos Principle | **Y** | amdgpu | sat3ll |
 | Thomas Was Alone | **Y** | intel | @jurf |
 | Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
 | Torchlight 2 | **N** | amdgpu | @pshpsh | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
+| Transistor | **Y** | amdgpu | sat3ll |
 | Turmoil | **Y** | intel | @jjardon |
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
