@@ -48,7 +48,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Empire: Total War | **Partial** | amdgpu | gerry | Everything is fine but fonts aren't legible
 | Europa Universalis IV | **Y** | amdgpu | gerry | Perfect
 | Faeria | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
-| FTL: Faster Than Light | **Y** | amdgpu | gerry | Perfect
+| FTL: Faster Than Light | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | GRID Autosport | **Y** | amdgpu | gerry | Perfect
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
