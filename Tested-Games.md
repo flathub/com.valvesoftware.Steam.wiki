@@ -100,3 +100,4 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Xcom 2 | **Y** | nvidia-381-22 | @sousuke88 | Perfect
 | Yooka-Laylee | **Y** | intel | @jjardon |
 | Zen Bound 2 | **Y** | | @feaneron |
+| Game Dev Tycoon | **N** | nvidia | user5145 | libgtk-x11-2.0.so.0: cannot open shared object file: No such file or directory, [fix](../issues/206#issuecomment-423439136)
