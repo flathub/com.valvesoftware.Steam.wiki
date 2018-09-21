@@ -36,6 +36,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
 | CS:GO | **Y** | amdgpu, intel | gerry (amdgpu), ernestask (intel) | Perfect
 | Crusader Kings II | **Y** | amdgpu | gerry | Perfect
+| Dead Cells | **Y** | intel | @johnchristopher | Perfect
 | Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
 | Deus Ex: Mankind Divided | **Y**, **Y** | amdgpu, nvidia-390-77 | gerry, Pshemas | Perfect
 | DiRT Rally | **Y** | amdgpu | gerry | Perfect
