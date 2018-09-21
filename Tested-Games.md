@@ -49,6 +49,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Europa Universalis IV | **Y** | amdgpu | gerry | Perfect
 | Faeria | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | FTL: Faster Than Light | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
+| Game Dev Tycoon | **N** | nvidia | user5145 | libgtk-x11-2.0.so.0: cannot open shared object file: No such file or directory, [fix](../issues/206#issuecomment-423432219)
 | GRID Autosport | **Y** | amdgpu | gerry | Perfect
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
@@ -100,4 +101,3 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Xcom 2 | **Y** | nvidia-381-22 | @sousuke88 | Perfect
 | Yooka-Laylee | **Y** | intel | @jjardon |
 | Zen Bound 2 | **Y** | | @feaneron |
-| Game Dev Tycoon | **N** | nvidia | user5145 | libgtk-x11-2.0.so.0: cannot open shared object file: No such file or directory, [fix](../issues/206#issuecomment-423432219)
