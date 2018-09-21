@@ -54,7 +54,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
 | Grow Home | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Half-Life | **Y** | intel | @jurf |
-| Half-Life 2 | **Y** | amdgpu | gerry | Perfect
+| Half-Life 2 | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Hearts of Iron IV | **Y** | amdgpu | sat3ll |
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
 | Invisible Inc. | **Y** | nvidia-390-77 | Pshemas | 
