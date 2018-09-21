@@ -15,7 +15,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Ballistic Overkill | **Y**(nvidia) | nvidia-396-51 | @Amosar | (nvidia) no issue
 | Bastion | **Y**, **Y** (nvidia) | amdgpu, intel, nvidia | gerry, @jurf, Pshemas | 
 | Battle Chasers: Nightwar | **Y** | nvidia-390-77 | Pshemas |
-| Battleblock Theater | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libsteam_api.so: cannot open shared object file: No such file or directory`
+| Battleblock Theater | **N**, **Y** (nvidia) | amdgpu, nvidia | gerry, user5145 | (nvidia) Perfect. (amdgpu) Doesn't Open `error while loading shared libraries: libsteam_api.so: cannot open shared object file: No such file or directory`
 | The Binding of Isaac: Rebirth | **Y** | nvidia-381-22 | @TingPing |
 | The Binding of Isaac: Rebirth | **Y** | amdgpu | gerry | Perfect
 | Black Mesa | **Y** | amdgpu | gerry | Perfect
