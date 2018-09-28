@@ -3,6 +3,11 @@ If you're using nVidia, this may mean Flatpak is running userspace drivers that 
 
 Beta nVidia driver versions are currently not packaged. If there's a stable package version that hasn't been packaged, please open an issue on [freedesktop-sdk-images](https://github.com/flatpak/freedesktop-sdk-images). If you really need beta drivers, see https://blog.tingping.se/2018/08/26/flatpak-host-extensions.html
 
+## The application is using a lot of disk space 
+This application installs Steam including its runtime under a sandbox in user home .var/app/com.valvesoftware.Steam. It looks to software running inside the application like regular user home. This directory will also contain all installed games, configurations and saves.
+
+The easiest way to free up space is to uninstall games you don't use within Steam. Removing contents directly is possible but any lost data will be ubrecoverable so don't touch it unless you're ready to risk your data and have read online how Steam stores data on Linux. Most of it should be relevant
+
 ## lib.so.6 cannot be found
 This is caused by Steam app having been installed by something that doesn't correctly follow dependencies and install runtime extensions. If you installed through command-line, update Flatpak and run flatpak update to fix the issue. If you were using some GUI, report a bug against that GUI.
 
