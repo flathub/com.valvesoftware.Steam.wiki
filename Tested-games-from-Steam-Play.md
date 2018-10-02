@@ -12,4 +12,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Left 4 Dead](https://store.steampowered.com/app/500)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Warhammer 40,000: Dawn of War - Soulstorm](https://store.steampowered.com/app/9450/Warhammer_40000_Dawn_of_War__Soulstorm/)|**Y**|Nvidia| @Pshemas| Perfect|
 |[PRO EVOLUTION SOCCER 2018](https://store.steampowered.com/app/592580/PRO_EVOLUTION_SOCCER_2018/)|**Y**|AMD| @pablodav| Perfect on a window|
+|[DOOM](https://store.steampowered.com/app/379720/DOOM/)|**Y**|AMD|@sat3ll|Perfect|
 </div>
