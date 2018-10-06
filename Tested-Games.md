@@ -94,7 +94,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | The Talos Principle | **Y** | amdgpu | sat3ll |
 | Thomas Was Alone | **Y** | intel | @jurf |
 | Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
-| Torchlight 2 | **N** | amdgpu, nvidia | @pshpsh, user5145 | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
+| Torchlight 2 | **N** | amdgpu, nvidia-410-57 | @pshpsh, user5145 | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
 | Transistor | **Y** | amdgpu | sat3ll |
 | Turmoil | **Y** | intel | @jjardon |
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
