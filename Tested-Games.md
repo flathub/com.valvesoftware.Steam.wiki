@@ -100,6 +100,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
 | Wasteland 2 Directors Cut | **Y** | nvidia-390-87 | @good-old-music |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
+| Worms W.M.D | **N** | intel | `/home/user/.var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/common/WormsWMD/Worms W.M.Dx64: error while loading shared libraries: libbsd.so.0: cannot open shared object file: No such file or directory` |
 | Xcom 2 | **Y** | nvidia-381-22 | @sousuke88 | Perfect |
 | XCOM 2 | **Y** | amdgpu | @espadav8 | ~~Loads and runs and technically could be played but frame rates are so low that it's basically unplayable~~ Turned out to be an issue with a (or few) that I had installed. Running the game with all mods disabled and game plays perfectly |
 | Yooka-Laylee | **Y** | intel | @jjardon |
