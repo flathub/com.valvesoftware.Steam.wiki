@@ -59,11 +59,15 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Half-Life 2 | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Hearts of Iron IV | **Y** | amdgpu | sat3ll |
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
+| Ironclad Tactics | **Y** | intel | @pablox-cl | Perfect
 | Invisible Inc. | **Y** | nvidia-390-77 | Pshemas | 
+| HIVESWAP: ACT 1 | **Y** | intel | @pablox-cl | Perfect
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Keep talking and ... | **Y** | nvidia-387.22 | @Clind99 | Perfect 
+| Ken Follett's The Pillars of Earth | **Y** | intel | @pablox-cl | Perfect
 | LIMBO | **Y** | intel, nvidia | @cheese, user5145 |Perfect 
+| LISA | **Y** | intel | @pablox-cl | Has some issues with font rendering. Can be workaround with `--solidFonts=true` in launch options. See [here](https://steamcommunity.com/app/335670/discussions/0/611696927917960741/) for more information and other possible alternatives. 
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
 | LUFTRAUSERS | **Y** | intel | @jurf |
 | MadMax | **Y** | nvidia-390-77 | Pshemas | Vulkan version works too.
@@ -71,9 +75,11 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
 | Northgard | **Y** | intel | i84c0re |
 | Nuclear Throne | **Y** | intel | @jurf |
+| Opus Magnum | **Y** | intel | @pablox-cl | Perfect
 | Outland | **Y** | intel | @jjardon |
 | Overcooked! 2 | **Y** | intel | @jjardon |
 | Paper, Please | **Y** | intel | @lollofra | Perfect
+| Planetary Annihilation: TITANS | **N** | intel | @pablox-cl | Throws error code basil, even when the integrity is checked as suggested by their FAQ.
 | Portal | **Y** | intel | @Exalm | Perfect
 | Portal 2 | **Y** | nvidia-387.22 | @Clind99 | Minor display bug in some menu writings and on-screen keys indications 
 | Ravenfield | **Y** | intel | @lexruee |
@@ -85,6 +91,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Shank | **Y** | amdgpu | sat3ll |
 | Skullgirls | **Y** | intel | ernestask |
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
+| SpaceChem | **Y** | intel | @pablox-cl | Perfect
 | SpeedRunners | **Y** | intel | @jjardon |
 | Stellaris | **Y** | intel | @dal00 | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/)
 | Sunless Sea | **Y** | amdgpu | sat3ll |
@@ -93,6 +100,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Team Fortress 2 | **Y** | nvidia-381-22 | @mople71 |
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
 | The Talos Principle | **Y** | amdgpu | sat3ll |
+| TIS-100 | **Y** | intel | @pablox-cl | Perfect
 | Thomas Was Alone | **Y** | intel | @jurf |
 | Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
 | Torchlight 2 | **N** | amdgpu, nvidia-410-57 | @pshpsh, user5145 | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
