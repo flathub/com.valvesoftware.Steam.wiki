@@ -55,3 +55,10 @@ User overrides are stored in ~/.local/share/flatpak/overrides/
 This is a Steam [bug](https://github.com/ValveSoftware/steam-for-linux/issues/3881). It can happen if you give access to the library by pointing to the `steamapps` folder directly, e.g. `--filesystem=/mnt/external_drive/games/steamapps`. In this case Steam will try to read the free disk space from `/mnt/external_drive/games`, which is outside the sandbox, and will show the free disk space of the root tmpfs instead.
 
 This can be fixed by allowing Steam access to the folder _containing_ `steamapps` (in this case by `--filesystem=/mnt/external_drive/games`), or by moving the Steam library into a separate folder (e.g. `/mnt/external_drive/games/steam_games/steamapps`, with the override being `--filesystem=/mnt/external_drive/games/steam_games`).
+
+## I want to add external disk for Steam libraries
+Do this by mounting the disk outside your home, then using 
+
+    flatpak override --user --filesystem=/path/to/mountpoint com.valvesoftware.Steam
+
+to expose the disk to Flatpak. Then directly in Steam add the other location as library.
