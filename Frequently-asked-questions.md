@@ -62,3 +62,13 @@ Do this by mounting the disk outside your home, then using
     flatpak override --user --filesystem=/path/to/mountpoint com.valvesoftware.Steam
 
 to expose the disk to Flatpak. Then directly in Steam add the other location as library. Exposing real user home to this application is not safe and the application tries hard not to run in that scenario to avoid breaking your home directory.
+
+Note that if you previously were using real home with the app, you may need to fix some directories manually. The application cannot fix anything, it was never supposed to have access to your real home directory to begin with:
+
+$HOME/.config vs $HOME/.var/app/com.valvesoftware.Steam/.config
+
+$HOME/.local/share/ vs $HOME/.var/app/com.valvesoftware.Steam/.local/share
+
+$HOME/.cache vs $HOME/.var/app/com.valvesoftware.Steam/.cache
+
+The third one should contain only non-persistent data, the second one contains all your games in addition to potentially save game data. The first one may contain save game data. If games were writing to non-standard directories outside XDG directories, no general advice for relocating data can be provided.
