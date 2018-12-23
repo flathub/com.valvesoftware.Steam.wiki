@@ -10,10 +10,11 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Grand Theft Auto III](https://store.steampowered.com/app/12100)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Titan Souls](https://store.steampowered.com/app/297130)|**Y**|Intel| @Alexander-Wilms | |
 |[Left 4 Dead](https://store.steampowered.com/app/500)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
-|[Warhammer 40,000: Dawn of War - Soulstorm](https://store.steampowered.com/app/9450/Warhammer_40000_Dawn_of_War__Soulstorm/)|**Y**|Nvidia| @Pshemas| Perfect|
-|[PRO EVOLUTION SOCCER 2018](https://store.steampowered.com/app/592580/PRO_EVOLUTION_SOCCER_2018/)|**Y**|AMD| @pablodav| Perfect on a window|
+|[Warhammer 40,000: Dawn of War - Soulstorm](https://store.steampowered.com/app/9450/Warhammer_40000_Dawn_of_War__Soulstorm)|**Y**|Nvidia| @Pshemas| Perfect|
+|[PRO EVOLUTION SOCCER 2018](https://store.steampowered.com/app/592580/PRO_EVOLUTION_SOCCER_2018)|**Y**|AMD| @pablodav| Perfect on a window|
 |[DOOM](https://store.steampowered.com/app/379720/DOOM)|**Y**|AMD|@sat3ll|Perfect|
 |[BioShock](https://store.steampowered.com/app/7670)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[My Free Farm 2](https://store.steampowered.com/app/799240)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
-|[My Little Farmies](https://store.steampowered.com/app/789100/My_Little_Farmies/)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
+|[My Little Farmies](https://store.steampowered.com/app/789100/My_Little_Farmies)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
+|[Horse Farm](https://store.steampowered.com/app/821670)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 </div>
