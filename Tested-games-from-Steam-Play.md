@@ -15,4 +15,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[DOOM](https://store.steampowered.com/app/379720/DOOM)|**Y**|AMD|@sat3ll|Perfect|
 |[BioShock](https://store.steampowered.com/app/7670)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[My Free Farm 2](https://store.steampowered.com/app/799240)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
+|[My Little Farmies](https://store.steampowered.com/app/789100/My_Little_Farmies/)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 </div>
