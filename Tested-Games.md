@@ -4,10 +4,10 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
-|Alien Isolation | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Doesn't Open `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
+|Alien Isolation | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24, nvidia-410-78 | gerry, Pshemas, @har9862 | Doesn't Open `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
 |Amnesia: A Machine for Pigs | **Y** | amdgpu | gerry | Perfect
 |Amnesia: The Dark Descent | **Y** | amdgpu | gerry | Perfect
-|Arma 3 | **Y** | amdgpu | gerry | Perfect
+|Arma 3 | **Y** | amdgpu, nvidia-410-78 | gerry, @har9862 | Perfect
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
 | Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open `Error in ./Audiosurf2.x86_64': munmap_chunk(): invalid pointer: 0x00007f5dfdd8ef40`
 | Awesomenauts | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
@@ -44,6 +44,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Don't Starve | **Y** | amdgpu | gerry | Perfect
 | Door Kickers | **Y** | amdgpu | gerry | Perfect
 | Dota 2 | **Y** | amdgpu | gerry | Perfect
+| Dreamfall Chapters | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Dying Light | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Seems broken on amdgpu regardless.
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
 | Empire: Total War | **Partial** | amdgpu | gerry | Everything is fine but fonts aren't legible
@@ -55,6 +56,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
 | Grow Home | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
+| Grand Theft Auto V | **Y** | nvidia-410-78 | @har9862 | Perfect (Steam Play – Proton 3.16-6)
 | Half-Life | **Y** | intel | @jurf |
 | Half-Life 2 | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Hearts of Iron IV | **Y** | amdgpu | sat3ll |
@@ -70,7 +72,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | LISA | **Y** | intel | @pablox-cl | Has some issues with font rendering. Can be workaround with `--solidFonts=true` in launch options. See [here](https://steamcommunity.com/app/335670/discussions/0/611696927917960741/) for more information and other possible alternatives. 
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
 | LUFTRAUSERS | **Y** | intel | @jurf |
-| MadMax | **Y** | nvidia-390-77 | Pshemas | Vulkan version works too.
+| MadMax | **Y** | nvidia-390-77, nvidia-410-78 | Pshemas, @har9862 | Vulkan version works too.
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
 | Northgard | **Y** | intel | i84c0re |
@@ -96,7 +98,8 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Stellaris | **Y** | intel | @dal00 | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/)
 | Sunless Sea | **Y** | amdgpu | sat3ll |
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
-| Super Time Force Ultra | **Y** | intel | @jurf |
+| Super Time Force Ultra | **Y** | intel | @jurf 
+| Surviving Mars | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Team Fortress 2 | **Y** | nvidia-381-22 | @mople71 |
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
 | The Talos Principle | **Y** | amdgpu | sat3ll |
@@ -106,6 +109,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Torchlight 2 | **N** | amdgpu, nvidia-410-57 | @pshpsh, user5145 | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
 | Transistor | **Y** | amdgpu | sat3ll |
 | Turmoil | **Y** | intel | @jjardon |
+| Two Point Hospital | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
 | Wasteland 2 Directors Cut | **Y** | nvidia-390-87 | @good-old-music |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
