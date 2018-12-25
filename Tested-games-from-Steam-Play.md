@@ -20,4 +20,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[My Sunny Resort](https://store.steampowered.com/app/821610)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Stonies](https://store.steampowered.com/app/788470)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Wauies - The Pet Shop Game](https://store.steampowered.com/app/767420)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
+|[Uptasia](https://store.steampowered.com/app/719730/Uptasia)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 </div>
