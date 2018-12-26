@@ -22,4 +22,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Wauies - The Pet Shop Game](https://store.steampowered.com/app/767420)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Uptasia](https://store.steampowered.com/app/719730/Uptasia)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[My Free Zoo](https://store.steampowered.com/app/694130/My_Free_Zoo)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
+|[Midnight Club 2](https://store.steampowered.com/app/12160)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 </div>
