@@ -118,3 +118,4 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | XCOM 2 | **Y** | amdgpu | @espadav8 | ~~Loads and runs and technically could be played but frame rates are so low that it's basically unplayable~~ Turned out to be an issue with a (or few) that I had installed. Running the game with all mods disabled and game plays perfectly |
 | Yooka-Laylee | **Y** | intel | @jjardon |
 | Zen Bound 2 | **Y** | | @feaneron |
+|Postal 2|**Y**|Intel| @LeandoStanger| Perfect|
