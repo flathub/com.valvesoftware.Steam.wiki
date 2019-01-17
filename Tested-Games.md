@@ -40,6 +40,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
 | Deus Ex: Mankind Divided | **Y**, **Y** | amdgpu, nvidia-390-77 | gerry, Pshemas | Perfect
 | DiRT Rally | **Y** | amdgpu | gerry | Perfect
+| Distance | **Y** | amdgpu | etam | Perfect
 | Divinity: Original Sin | **Partial** | amdgpu | gerry | It works but requires hacks regardless of flatpak or not. Might be wise to ignore testing this.
 | Don't Starve | **Y** | amdgpu | gerry | Perfect
 | Door Kickers | **Y** | amdgpu | gerry | Perfect
