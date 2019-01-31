@@ -90,7 +90,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Rimworld | **Y** | amdgpu | @EspadaV8 |  |
 | Rise of the Tomb Raider | **Partial**, **Y** (nvidia) | amdgpu, nvidia-390-77 | @Ozymandias117, Pshemas | Requirements list Mesa 17.3.5 or newer. Does not start with default runtime. Adding org.freedesktop.Platform.GL.default runs, but slowly and with lighting glitches
 | Rocket League | **Y** | amdgpu | @verbumfeit |
-| Serious Sam Fusion 2017 | **N** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14))
+| Serious Sam Fusion 2017 | **Y** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14))
 | Shank | **Y** | amdgpu | sat3ll |
 | Skullgirls | **Y** | intel | ernestask |
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
