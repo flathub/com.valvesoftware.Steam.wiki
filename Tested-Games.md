@@ -86,6 +86,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Portal | **Y** | intel | @Exalm | Perfect
 | Portal 2 | **Y** | nvidia-387.22 | @Clind99 | Minor display bug in some menu writings and on-screen keys indications 
 | Ravenfield | **Y** | intel | @lexruee |
+| Resident Evil 2 | **N** | amd | @m0nt3sh0t | Rendering issues with RADV needs Mesa 18.3.3 or newer to resolve, otherwise the game would work fine. Game launches correctly with mfplat work arounds.
 | Revenge of the Titans | **N** | any | @Alexander-Wilms | java.lang.UnsatisfiedLinkError: /home/[...]/steamapps/common/Revenge of the Titans/lib/i386/libawt_xawt.so: libXext.so.6: cannot open shared object file: No such file or directory |
 | Rimworld | **Y** | amdgpu | @EspadaV8 |  |
 | Rise of the Tomb Raider | **Partial**, **Y** (nvidia) | amdgpu, nvidia-390-77 | @Ozymandias117, Pshemas | Requirements list Mesa 17.3.5 or newer. Does not start with default runtime. Adding org.freedesktop.Platform.GL.default runs, but slowly and with lighting glitches
