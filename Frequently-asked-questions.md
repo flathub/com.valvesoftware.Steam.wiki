@@ -2,7 +2,7 @@
 If you're using nVidia, this may mean Flatpak is running userspace drivers that are incompatible with your host installation. The first thing to try is to do `flatpak update` in terminal.
 
 ## The application is using a lot of disk space 
-This application installs Steam including its runtime under a sandbox in user home .var/app/com.valvesoftware.Steam. It looks to software running inside the application like regular user home. This directory will also contain all installed games, configurations and saves.
+This application installs Steam including its runtime under a sandbox in `~/.var/app/com.valvesoftware.Steam`. It looks to software running inside the application like regular user home. This directory will also contain all installed games, configurations and saves.
 
 The easiest way to free up space is to uninstall games you don't use within Steam. Removing contents directly is possible but any lost data will be ubrecoverable so don't touch it unless you're ready to risk your data and have read online how Steam stores data on Linux. Most of it should be relevant
 
