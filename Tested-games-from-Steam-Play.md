@@ -27,4 +27,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[The Legend of Korra](https://store.steampowered.com/app/281690)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Tactical Monsters Rumble Arena](https://store.steampowered.com/app/705220)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Grand Theft Auto: San Andreas](https://store.steampowered.com/app/12120/Grand_Theft_Auto_San_Andreas)|**Y**|Intel/AMD| @LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
+|[League of Pirates](https://store.steampowered.com/app/719720)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 </div>
