@@ -10,8 +10,8 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Grand Theft Auto III](https://store.steampowered.com/app/12100)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Titan Souls](https://store.steampowered.com/app/297130)|**Y**|Intel| @Alexander-Wilms | |
 |[Left 4 Dead](https://store.steampowered.com/app/500)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
-|[Warhammer 40,000: Dawn of War - Soulstorm](https://store.steampowered.com/app/9450/Warhammer_40000_Dawn_of_War__Soulstorm)|**Y**|Nvidia| @Pshemas| Perfect|
-|[PRO EVOLUTION SOCCER 2018](https://store.steampowered.com/app/592580/PRO_EVOLUTION_SOCCER_2018)|**Y**|AMD| @pablodav| Perfect on a window|
+|[Warhammer 40,000: Dawn of War - Soulstorm](https://store.steampowered.com/app/9450)|**Y**|Nvidia| @Pshemas| Perfect|
+|[PRO EVOLUTION SOCCER 2018](https://store.steampowered.com/app/592580)|**Y**|AMD| @pablodav| Perfect on a window|
 |[DOOM](https://store.steampowered.com/app/379720/DOOM)|**Y**|AMD|@sat3ll|Perfect|
 |[NieR:Automata™](https://store.steampowered.com/app/524220)|**Y**|AMD|@sat3ll|Perfect|
 |[BioShock](https://store.steampowered.com/app/7670)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
@@ -21,11 +21,12 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[My Sunny Resort](https://store.steampowered.com/app/821610)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Stonies](https://store.steampowered.com/app/788470)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Wauies - The Pet Shop Game](https://store.steampowered.com/app/767420)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
-|[Uptasia](https://store.steampowered.com/app/719730/Uptasia)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
-|[My Free Zoo](https://store.steampowered.com/app/694130/My_Free_Zoo)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
+|[Uptasia](https://store.steampowered.com/app/719730)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
+|[My Free Zoo](https://store.steampowered.com/app/694130)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Midnight Club 2](https://store.steampowered.com/app/12160)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[The Legend of Korra](https://store.steampowered.com/app/281690)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Tactical Monsters Rumble Arena](https://store.steampowered.com/app/705220)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Grand Theft Auto: San Andreas](https://store.steampowered.com/app/12120/Grand_Theft_Auto_San_Andreas)|**Y**|Intel/AMD| @LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
 |[League of Pirates](https://store.steampowered.com/app/719720)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
+|[Bully: Scholarship Edition](https://store.steampowered.com/app/12200)|**Y**|Intel/AMD| @LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
 </div>
