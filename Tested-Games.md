@@ -77,6 +77,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | MadMax | **Y** | nvidia-390-77, nvidia-410-78 | Pshemas, @har9862 | Vulkan version works too.
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
+| Neverwinter Nights: Enhanced Edition | **N** | intel | MrSAndersson | Crash on start
 | Northgard | **Y** | intel | i84c0re |
 | Nuclear Throne | **Y** | intel | @jurf |
 | Opus Magnum | **Y** | intel | @pablox-cl | Perfect
