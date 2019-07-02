@@ -97,6 +97,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Serious Sam Fusion 2017 | **Y** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14))
 | Shank | **Y** | amdgpu | sat3ll |
 | Skullgirls | **Y** | intel | ernestask |
+| Slay the Spire | **Y** | intel | MrSAndersson | Flawless
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
 | SpaceChem | **Y** | intel | @pablox-cl | Perfect
 | SpeedRunners | **Y** | intel | @jjardon |
