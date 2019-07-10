@@ -30,15 +30,4 @@ flatpak run com.valvesoftware.Steam//beta --reset
 
 ## I want to test the new shader compiler for Mesa by Valve
 
-Note that this is under development and your mileage may vary
-```
-flatpak remote-add --user freedesktop-sdk https://cache.sdk.freedesktop.org/freedesktop-sdk.flatpakrepo
-flatpak install freedesktop-sdk org.freedesktop.Platform.GL.mesa-aco//19.08beta
-flatpak install freedesktop-sdk org.freedesktop.Platform.GL32.mesa-aco//19.08beta
-```
-
-Uninstallation can be done through
-```
-flatpak uninstall org.freedesktop.Platform.GL.mesa-aco//19.08beta
-flatpak uninstall org.freedesktop.Platform.GL32.mesa-aco//19.08beta
-```
+https://valentindavid.com/posts/2019-07-04-testing-mesa-aco-with-flatpak/
