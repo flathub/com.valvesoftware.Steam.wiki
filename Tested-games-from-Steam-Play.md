@@ -29,4 +29,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Grand Theft Auto: San Andreas](https://store.steampowered.com/app/12120/Grand_Theft_Auto_San_Andreas)|**Y**|Intel/AMD| @LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
 |[League of Pirates](https://store.steampowered.com/app/719720)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 |[Bully: Scholarship Edition](https://store.steampowered.com/app/12200)|**Y**|Intel/AMD| @LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
+|[Deus Ex: The Fall](https://store.steampowered.com/app/258180)|**Y**|Intel/AMD| @LeandoStanger| Perfect|
 </div>
