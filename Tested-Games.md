@@ -85,6 +85,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Outland | **Y** | intel | @jjardon |
 | Overcooked! 2 | **Y** | intel | @jjardon |
 | Paper, Please | **Y** | intel | @lollofra | Perfect
+| Path of Exile | **Y** | intel | @henfen | Perfect
 | Planetary Annihilation: TITANS | **N** | intel | @pablox-cl | Throws error code basil, even when the integrity is checked as suggested by their FAQ.
 | Portal | **Y** | intel | @Exalm | Perfect
 | Portal 2 | **Y** | nvidia-387.22 | @Clind99 | Minor display bug in some menu writings and on-screen keys indications 
