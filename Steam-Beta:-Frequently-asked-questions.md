@@ -27,7 +27,3 @@ To reset Steam Beta for a clean install and settings try:
 ```
 flatpak run com.valvesoftware.Steam//beta --reset
 ```
-
-## I want to test the new shader compiler for Mesa by Valve
-
-https://gitlab.com/freedesktop-sdk/freedesktop-sdk/wikis/mesa-ACO
