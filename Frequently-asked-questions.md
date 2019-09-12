@@ -70,3 +70,7 @@ $HOME/.local/share/ vs $HOME/.var/app/com.valvesoftware.Steam/.local/share
 $HOME/.cache vs $HOME/.var/app/com.valvesoftware.Steam/.cache
 
 The third one should contain only non-persistent data, the second one contains all your games in addition to potentially save game data. The first one may contain save game data. If games were writing to non-standard directories outside XDG directories, no general advice for relocating data can be provided.
+
+## I want to test the new shader compiler for Mesa by Valve
+
+https://valentindavid.com/posts/2019-09-12-testing-mesa-aco-with-flatpak-updated/
