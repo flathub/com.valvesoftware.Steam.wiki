@@ -30,4 +30,4 @@ flatpak run com.valvesoftware.Steam//beta --reset
 
 ## I want to test the new shader compiler for Mesa by Valve
 
-https://valentindavid.com/posts/2019-07-04-testing-mesa-aco-with-flatpak/
+https://github.com/flathub/com.valvesoftware.Steam/wiki/Frequently-asked-questions#i-want-to-test-the-new-shader-compiler-for-mesa-by-valve
