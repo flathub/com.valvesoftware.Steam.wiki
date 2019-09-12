@@ -73,23 +73,6 @@ The third one should contain only non-persistent data, the second one contains a
 
 ## I want to test the new shader compiler for Mesa by Valve
 
-So here is the procedure. Install the runtime and the mesa extensions:
-```
-flatpak remote-add --user freedesktop-sdk https://cache.sdk.freedesktop.org/freedesktop-sdk.flatpakrepo
-flatpak install --user freedesktop-sdk \
-    org.freedesktop.Platform.GL.mesa-aco//19.08 \
-    org.freedesktop.Platform.GL32.mesa-aco//19.08
-```
-
-If you want to test Mesa ACO, use `FLATPAK_GL_DRIVERS=mesa-aco flatpak run com.valvesoftware.Steam`.
-
-If you want to permanently enable Mesa ACO, use `flatpak --user override --env=FLATPAK_GL_DRIVERS=mesa-aco
-com.valvesoftware.Steam`
-
-You should see somewhere in the console the following message:
-
-`WARNING: Experimental compiler backend enabled. Here be dragons! Incorrect rendering, GPU hangs and/or resets are likely`
-
-Adapted from https://valentindavid.com/posts/2019-09-12-testing-mesa-aco-with-flatpak-updated/
+https://gitlab.com/freedesktop-sdk/freedesktop-sdk/wikis/mesa-ACO
 
 
