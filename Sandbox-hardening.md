@@ -7,7 +7,7 @@ By default this application does not have a very strict sandbox. There's been su
     flatpak --user override --nofilesystem=xdg-pictures com.valvesoftware.Steam
 
 ### Steam has too wide access to my devices! (may prevent controllers from working)
-    flatpak --user override --no-device=all com.valvesoftware.Steam
+    flatpak --user override --nodevice=all com.valvesoftware.Steam
 
     flatpak --user override --device=dri com.valvesoftware.Steam 
 
