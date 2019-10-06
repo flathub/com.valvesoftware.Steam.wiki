@@ -11,7 +11,7 @@ If you're using nVidia, this may mean Flatpak is running userspace drivers that 
 ## The application is using a lot of disk space 
 This application installs Steam including its runtime under a sandbox in `~/.var/app/com.valvesoftware.Steam`. It looks to software running inside the application like regular user home. This directory will also contain all installed games, configurations and saves.
 
-The easiest way to free up space is to uninstall games you don't use within Steam. Removing contents directly is possible but any lost data will be ubrecoverable so don't touch it unless you're ready to risk your data and have read online how Steam stores data on Linux. Most of it should be relevant
+The easiest way to free up space is to uninstall games you don't use within Steam. Removing contents directly is possible but any lost data will be unrecoverable so don't touch it unless you're ready to risk your data and have read online how Steam stores data on Linux. Most of it should be relevant.
 
 ## lib.so.6 cannot be found
 This is caused by Steam app having been installed by something that doesn't correctly follow dependencies and install runtime extensions. If you installed through command-line, update Flatpak and run flatpak update to fix the issue. If you were using some GUI, report a bug against that GUI.
@@ -22,12 +22,12 @@ To reset steam for a clean install and settings try:
     flatpak run com.valvesoftware.Steam --reset
 
 ## My controller isn't recognized at all
-Most controllers require udev rules installed on the host to be usable. The Flatpak application doesn't have permissions to install udev rules in appropriate locations and udev rules shipped by Steam may also be insufficient without distribution customizations. See discussion in https://github.com/flathub/com.valvesoftware.Steam/issues/8 on locating good udev rules for your system
+Most controllers require udev rules installed on the host to be usable. The Flatpak application doesn't have permissions to install udev rules in appropriate locations and udev rules shipped by Steam may also be insufficient without distribution customizations. See discussion in https://github.com/flathub/com.valvesoftware.Steam/issues/8 on locating good udev rules for your system.
 
 ## I don't have any bluetooth support for my Steam Controller
-For now bluetooth support isn't available by default. See [#88](https://github.com/flathub/com.valvesoftware.Steam/issues/89)
+For now bluetooth support isn't available by default. See [#88](https://github.com/flathub/com.valvesoftware.Steam/issues/89).
 
-You can manually enable it through 
+You can manually enable it through: 
 
     flatpak --user override --allow=bluetooth com.valvesoftware.Steam.
 
@@ -37,21 +37,21 @@ Note that this requires a very new version of Flatpak and running this command i
 First of all, make sure you're running Flatpak 0.9.99 or later. If you're not, you should try upgrading. If the problem persists with 0.9.99 or later, file an issue for analysis whether the issue is related to Flatpak, Steam runtime or the game itself.
 
 ## I can't see any notifications
-Notifications are disabled by default but support is built in. You can enable them locally through
+Notifications are disabled by default but support is built in. You can enable them locally through:
 
     flatpak --user override --talk-name=org.freedesktop.Notifications com.valvesoftware.Steam
 
 ## brap: Can't make symlink at $HOME/...
-Symlinks in home directory are not supported. See https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue
+Symlinks in home directory are not supported. See: https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue.
 
 ## I'm having incorrect timezone in Steam
-There's a fairly brute algorithm in place to try to guess correct variable to set to TZ. The application ignores TZ environment variable since the rules for TZ are reasonably complex. If your timezone is wrong and you want to override it, you can use this (Remember that zoneinfo must be a valid item under /usr/share/zoneinfo within the Flatpak application. You can find out what they are by entering flatpak through flatpak run --command=bash com.valvesoftware.Steam and looking into what /usr/share/zoneinfo has)
+There's a fairly brute algorithm in place to try to guess correct variable to set to TZ. The application ignores TZ environment variable since the rules for TZ are reasonably complex. If your timezone is wrong and you want to override it, you can use this (Remember that zoneinfo must be a valid item under /usr/share/zoneinfo within the Flatpak application. You can find out what they are by entering flatpak through flatpak run --command=bash com.valvesoftware.Steam and looking into what /usr/share/zoneinfo has):
 
     flatpak --user override --env=TZ=zoneinfo com.valvesoftware.Steam
 
 ## Numbers don't look properly localized in Steam
 There's a hardcoded LC_NUMERIC=C. See https://github.com/flathub/com.valvesoftware.Steam/issues/62
-If you find out the crashes no longer happen with described locales, comment on the case and we workaround might get removed given sufficient testing
+If you find out the crashes no longer happen with described locales, comment on the case and we workaround might get removed given sufficient testing.
 
 ## I messed up Steam app with overrides and now it won't start
 User overrides are stored in ~/.local/share/flatpak/overrides/
@@ -62,7 +62,7 @@ This is a Steam [bug](https://github.com/ValveSoftware/steam-for-linux/issues/38
 This can be fixed by allowing Steam access to the folder _containing_ `steamapps` (in this case by `--filesystem=/mnt/external_drive/games`), or by moving the Steam library into a separate folder (e.g. `/mnt/external_drive/games/steam_games/steamapps`, with the override being `--filesystem=/mnt/external_drive/games/steam_games`).
 
 ## I want to add external disk for Steam libraries
-Do this by mounting the disk outside your home, then using 
+Do this by mounting the disk outside your home, then using:
 
     flatpak override --user --filesystem=/path/to/mountpoint com.valvesoftware.Steam
 
