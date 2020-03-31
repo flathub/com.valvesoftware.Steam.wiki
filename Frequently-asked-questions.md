@@ -80,5 +80,5 @@ The third one should contain only non-persistent data, the second one contains a
 
 ## I want to test the new shader compiler for Mesa by Valve
 
-You can try `flatpak override --env=RADV_PERFTEST=aco
+You can try `flatpak override --user --env=RADV_PERFTEST=aco
 com.valvesoftware.Steam`
