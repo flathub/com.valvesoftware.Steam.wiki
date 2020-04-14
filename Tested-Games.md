@@ -12,6 +12,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
 | Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open `Error in ./Audiosurf2.x86_64': munmap_chunk(): invalid pointer: 0x00007f5dfdd8ef40`
 | Awesomenauts | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
+| Baba is You | **Y** | amdgpu | @moviuro | Perfect
 | Badland | **Y** | amdgpu | gerry | Perfect
 | Ballistic Overkill | **Y**(nvidia) | nvidia-396-51 | @Amosar | (nvidia) no issue
 | Bastion | **Y**, **Y** (nvidia) | amdgpu, intel, nvidia | gerry, @jurf, Pshemas | 
@@ -24,8 +25,9 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Bioshock Infinite | **Partial**, **Y** | amdgpu, nvidia-390-77 | gerry, Pshemas | Game loads but fps is unplayable. Works ok on nvidia
 | Borderlands 2 | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Borderlands 2 | **Partial** | amdgpu | gerry | Crashes at checking for game updates part of game load up. Offline Perfect
-| Borderlands 2 | **Y** | nvidia-387.22 | @Clind99 | Perfect
+| Borderlands 2 | **Y** | nvidia-387.22, amdgpu | @Clind99, @moviuro | Perfect. @moviuro didn't try multiplayer game
 | Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
+| Borderlands: The Pre-Sequel | **Y** | amdgpu | @moviuro | Perfect, not tested multiplayer game
 | Broforce | **Y**, **Y** (nvidia) | intel, nvidia-390-77 | @lexruee, Pshemas |
 | Broforce | **N** | amdgpu | gerry | Doesn't Open ``Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520``
 | The Cave | **Y** | amdgpu | gerry | Perfect
@@ -79,13 +81,14 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
 | Neverwinter Nights: Enhanced Edition | **N** | intel | MrSAndersson | Crash on start and spits out a debug file |
+| Nier:Automata | **N** | amdgpu | @moviuro | Host lockup. Must hardware reset.
 | Northgard | **Y** | intel | i84c0re |
 | Nuclear Throne | **Y** | intel | @jurf |
 | Opus Magnum | **Y** | intel | @pablox-cl | Perfect
 | Outland | **Y** | intel | @jjardon |
 | Overcooked! 2 | **Y** | intel | @jjardon |
 | Paper, Please | **Y** | intel | @lollofra | Perfect
-| Path of Exile | **Y** | intel | @henfen | Perfect
+| Path of Exile | **Y** | intel, amdgpu | @henfen, @moviuro | Perfect
 | Planetary Annihilation: TITANS | **N** | intel | @pablox-cl | Throws error code basil, even when the integrity is checked as suggested by their FAQ.
 | Portal | **Y** | intel | @Exalm | Perfect
 | Portal 2 | **Y** | nvidia-387.22 | @Clind99 | Minor display bug in some menu writings and on-screen keys indications 
@@ -103,7 +106,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
 | SpaceChem | **Y** | intel | @pablox-cl | Perfect
 | SpeedRunners | **Y** | intel | @jjardon |
-| Stellaris | **Y** | intel | @dal00 | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/)
+| Stellaris | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable. Must continuously run `bspc node 0x... --state fullscreen`
 | Sunless Sea | **Y** | amdgpu | sat3ll |
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
 | Super Time Force Ultra | **Y** | intel | @jurf 
@@ -119,7 +122,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Turmoil | **Y** | intel | @jjardon |
 | Two Point Hospital | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
-| Wasteland 2 Directors Cut | **Y** | nvidia-390-87 | @good-old-music |
+| Wasteland 2 Directors Cut | **Y** | nvidia-390-87, amdgpu | @good-old-music, @moviuro |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
 | Worms W.M.D | **Y** | intel | i84c0re | [#252](https://github.com/flathub/com.valvesoftware.Steam/issues/252) |
 | Xcom 2 | **Y** | nvidia-381-22 | @sousuke88 | Perfect |
