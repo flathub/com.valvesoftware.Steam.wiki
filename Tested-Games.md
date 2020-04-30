@@ -39,6 +39,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***``
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
 | CS:GO | **Y** | amdgpu, intel | gerry (amdgpu), ernestask (intel) | Perfect
+| CS2D | **Y** | intel | @akosiaris | Perfect
 | Crusader Kings II | **Y** | amdgpu | gerry | Perfect
 | Dead Cells | **Y** | intel | @johnchristopher | Perfect
 | Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
@@ -52,8 +53,11 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Dreamfall Chapters | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Dying Light | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Seems broken on amdgpu regardless.
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
+| Elite Dangerous | **Partial** | intel | akosiaris | Game starts and training works, but normal gameplay crushes. Proton is required.
 | Empire: Total War | **Partial** | amdgpu | gerry | Everything is fine but fonts aren't legible
 | Europa Universalis IV | **Y** | amdgpu | gerry | Perfect
+| Endless Sky | **Y** | intel | @akosiaris | Perfect
+| EVE Online | **Y** | intel | @akosiaris | Perfect
 | Faeria | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | FTL: Faster Than Light | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Game Dev Tycoon | **N** | nvidia | user5145 | libgtk-x11-2.0.so.0: cannot open shared object file: No such file or directory, [fix](../issues/206#issuecomment-423432219)
@@ -73,6 +77,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Keep talking and ... | **Y** | nvidia-387.22 | @Clind99 | Perfect 
 | Ken Follett's The Pillars of Earth | **Y** | intel | @pablox-cl | Perfect
+| Kerbal Space Program | **Y** | intel | @akosiaris | Perfect
 | LIMBO | **Y** | intel, nvidia | @cheese, user5145 |Perfect 
 | LISA | **Y** | intel | @pablox-cl | Has some issues with font rendering. Can be workaround with `--solidFonts=true` in launch options. See [here](https://steamcommunity.com/app/335670/discussions/0/611696927917960741/) for more information and other possible alternatives. 
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
@@ -106,6 +111,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
 | SpaceChem | **Y** | intel | @pablox-cl | Perfect
 | SpeedRunners | **Y** | intel | @jjardon |
+| StarConflict| **Partial**| intel| @akosiaris| Game crashes after having reached a certain level and trying to play other than the basic missions
 | Stellaris | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable. Must continuously run `bspc node 0x... --state fullscreen`
 | Sunless Sea | **Y** | amdgpu | sat3ll |
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
@@ -119,6 +125,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
 | Torchlight 2 | **N** | amdgpu, nvidia-410-57 | @pshpsh, user5145 | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
 | Transistor | **Y** | amdgpu | sat3ll |
+| TrackMania Nations Forever | **Partial** | intel | @akosiaris | Game crashes when trying to start a race.
 | Turmoil | **Y** | intel | @jjardon |
 | Two Point Hospital | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
