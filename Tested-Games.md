@@ -137,4 +137,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | XCOM 2 + WotC | **Y** | amdgpu | @vinzv | Perfect, even with some mods enabled |
 | Yooka-Laylee | **Y** | intel | @jjardon |
 | Zen Bound 2 | **Y** | | @feaneron |
-|Postal 2|**Y**|Intel| @LeandoStanger| Perfect|
+| Postal 2|**Y**|Intel| @LeandoStanger| Perfect|
+| [The Long Dark](https://store.steampowered.com/app/305620) | **Y** | Nvidia | @LLNet | perfect |
