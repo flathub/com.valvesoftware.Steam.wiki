@@ -7,6 +7,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 
 | Game | Works | Driver | Compatibility tool | Tester | Notes |
 | ---- | :---: | ------ | ------ | ------ | ----- |
+| [Age of Empires 2: Definitive Edition ](https://store.steampowered.com/app/813780) | **Y** | Nvidia | Proton | @LLNet | Single play work perfect.|
 |[Grand Theft Auto III](https://store.steampowered.com/app/12100)|**Y**|Intel/AMD|Proton|@LeandoStanger| Perfect|
 |[Titan Souls](https://store.steampowered.com/app/297130)|**Y**|Intel|Proton| @Alexander-Wilms | |
 |[Left 4 Dead](https://store.steampowered.com/app/500)|**Y**|Intel/AMD|Proton| @LeandoStanger| Perfect|
