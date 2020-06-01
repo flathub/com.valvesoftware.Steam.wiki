@@ -50,6 +50,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Don't Starve | **Y** | amdgpu | gerry | Perfect
 | Door Kickers | **Y** | amdgpu | gerry | Perfect
 | Dota 2 | **Y** | amdgpu | gerry | Perfect
+| Dota: Underlords | **N** | amdgpu | @kdeleteme | Doesn't work, on amdgpu at least. Shows the error: "Failed to initialize Vulkan. Please make sure your driver and GPU support Vulkan"
 | Dreamfall Chapters | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Dying Light | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Seems broken on amdgpu regardless.
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
