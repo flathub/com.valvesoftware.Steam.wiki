@@ -5,8 +5,8 @@ We have an automatically activated tool called shared-library-guard which can bl
 
 If you don't know what the problem is, please create an issue. First step is we need to figure out what the executable name is. You can basically just do `SHARED_LIBRARY_GUARD_DEBUG="*(/*|/.*)/*" flatpak run com.valvesoftware.Steam > output.log 2>&1`, launch the game and attach the output to an issue after closing the app. We'll help you creating a working pull request with blocklist entries for the game.
 
-## glXChooseVisual failed
-If you're using nVidia, this may mean Flatpak is running userspace drivers that are incompatible with your host installation. The first thing to try is to do `flatpak update` in terminal.
+## glXChooseVisual failed, segfaults etc with nVidia
+If you're using nVidia, this may mean Flatpak is running userspace drivers that are incompatible with your host installation. The first thing to try is to do `flatpak update` in terminal. If there is no corresponding flatpak extension for your drivers, request one at https://github.com/flathub/org.freedesktop.Platform.GL.nvidia/issues
 
 ## The application is using a lot of disk space 
 This application installs Steam including its runtime under a sandbox in `~/.var/app/com.valvesoftware.Steam`. It looks to software running inside the application like regular user home. This directory will also contain all installed games, configurations and saves.
