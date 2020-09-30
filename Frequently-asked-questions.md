@@ -69,7 +69,7 @@ Do this by mounting the disk outside your home, then using:
 
     flatpak override --user --filesystem=/path/to/mountpoint com.valvesoftware.Steam
 
-to expose the disk to Flatpak. Then directly in Steam add the other location as library. Exposing real user home to this application is not safe and the application tries hard not to run in that scenario to avoid breaking your home directory.
+to expose the disk to Flatpak. Then directly in Steam add the other location as library. (https://support.steampowered.com/kb_article.php?ref=7418-YUBN-8129) Exposing real user home to this application is not safe and the application tries hard not to run in that scenario to avoid breaking your home directory.
 
 Note that if you hit this FAQ section due to an error message and were previously using real home with the app, you may need to fix some directories manually. The application cannot fix anything, it was never supposed to have access to your real home directory to begin with:
 
