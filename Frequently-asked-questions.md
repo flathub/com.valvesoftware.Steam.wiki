@@ -85,3 +85,7 @@ The third one should contain only non-persistent data, the second one contains a
 
 You can try `flatpak override --user --env=RADV_PERFTEST=aco
 com.valvesoftware.Steam`
+
+## System Tray icons for Steam are missing
+Try: `ln -s ~/.var/app/com.valvesoftware.Steam/.local/share/Steam ~/.local/share/Steam`.
+Possible explanation: systray is looking for the icons in ~/.local/share/Steam (same as in "bare-metal" version); but flatpaks are installed under .var/app/.
