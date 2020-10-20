@@ -44,8 +44,8 @@ Notifications are disabled by default but support is built in. You can enable th
 
     flatpak --user override --talk-name=org.freedesktop.Notifications com.valvesoftware.Steam
 
-## brap: Can't make symlink at $HOME/...
-Symlinks in home directory are not supported. See: https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue.
+## bwrap: Can't make symlink at $HOME/...
+Symlinks in home directory are not supported. See: https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue and [possible workaround](https://github.com/flatpak/flatpak/issues/1658#issuecomment-712853642).
 
 ## I'm having incorrect timezone in Steam
 There's a fairly brute algorithm in place to try to guess correct variable to set to TZ. The application ignores TZ environment variable since the rules for TZ are reasonably complex. If your timezone is wrong and you want to override it, you can use this (Remember that zoneinfo must be a valid item under /usr/share/zoneinfo within the Flatpak application. You can find out what they are by entering flatpak through flatpak run --command=bash com.valvesoftware.Steam and looking into what /usr/share/zoneinfo has):
