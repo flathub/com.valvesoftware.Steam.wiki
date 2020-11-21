@@ -27,15 +27,6 @@ Most controllers require udev rules installed on the host to be usable. The Flat
 ## My controller isn't recognized in games
 Controller emulation / remapping ("Controller Configuration" in the big picture menu) can block a games access to real controllers in favour of a virtual "Microsoft X-Box 360 pad". The virtual controller only works when the game window is focused. The creation of the virtual controller can fail, with the error `Couldn't initialize virtual gamepad: Couldn't open /dev/uinput for writing` printed in the terminal. This can be fixed by giving your user write access to `/dev/uinput`.
 
-## I don't have any bluetooth support for my Steam Controller
-For now bluetooth support isn't available by default. See [#88](https://github.com/flathub/com.valvesoftware.Steam/issues/89).
-
-You can manually enable it through: 
-
-    flatpak --user override --allow=bluetooth com.valvesoftware.Steam.
-
-Note that this requires a very new version of Flatpak and running this command in Flatpak 0.10.2 or older will most likely prevent Steam from starting at all.
-
 ## I'm having strange library loading issues
 First of all, make sure you're running Flatpak 0.9.99 or later. If you're not, you should try upgrading. If the problem persists with 0.9.99 or later, file an issue for analysis whether the issue is related to Flatpak, Steam runtime or the game itself.
 
