@@ -80,3 +80,6 @@ com.valvesoftware.Steam`
 ## System Tray icons for Steam are missing
 Try: `ln -s ~/.var/app/com.valvesoftware.Steam/.local/share/Steam ~/.local/share/Steam`.
 Possible explanation: systray is looking for the icons in ~/.local/share/Steam (same as in "bare-metal" version); but flatpaks are installed under .var/app/.
+
+## My issue is not related with anything listed here
+Also search for https://help.steampowered.com/ for tips. Do make sure to primarily file issues against this repo.
