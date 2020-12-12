@@ -37,7 +37,7 @@ Most controllers require udev rules installed on the host to be usable. The Flat
 Controller emulation / remapping ("Controller Configuration" in the big picture menu) can block a games access to real controllers in favour of a virtual "Microsoft X-Box 360 pad". The virtual controller only works when the game window is focused. The creation of the virtual controller can fail, with the error `Couldn't initialize virtual gamepad: Couldn't open /dev/uinput for writing` printed in the terminal. This can be fixed by giving your user write access to `/dev/uinput`.
 
 == bwrap: Can't make symlink at $HOME/... ==
-Symlinks in home directory are not supported. See: https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue and [possible workaround](https://github.com/flatpak/flatpak/issues/1658#issuecomment-712853642).
+Symlinks in home directory are not supported. See: https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue.
 
 ## I'm having incorrect timezone in Steam
 There's a fairly brute algorithm in place to try to guess correct variable to set to TZ. The application ignores TZ environment variable since the rules for TZ are reasonably complex. If your timezone is wrong and you want to override it, you can use this (Remember that zoneinfo must be a valid item under /usr/share/zoneinfo within the Flatpak application. You can find out what they are by entering flatpak through flatpak run --command=bash com.valvesoftware.Steam and looking into what /usr/share/zoneinfo has):
