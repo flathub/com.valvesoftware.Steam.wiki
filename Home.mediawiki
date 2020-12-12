@@ -52,7 +52,7 @@ If you find out the crashes no longer happen with described locales, comment on 
 User overrides are stored in ~/.local/share/flatpak/overrides/
 
 == Steam shows wrong free disk space on non-default libraries ==
-This is a Steam [bug](https://github.com/ValveSoftware/steam-for-linux/issues/3881). It can happen if you give access to the library by pointing to the `steamapps` folder directly, e.g. `--filesystem=/mnt/external_drive/games/steamapps`. In this case Steam will try to read the free disk space from `/mnt/external_drive/games`, which is outside the sandbox, and will show the free disk space of the root tmpfs instead.
+This is a Steam https://github.com/ValveSoftware/steam-for-linux/issues/3881. It can happen if you give access to the library by pointing to the `steamapps` folder directly, e.g. `--filesystem=/mnt/external_drive/games/steamapps`. In this case Steam will try to read the free disk space from `/mnt/external_drive/games`, which is outside the sandbox, and will show the free disk space of the root tmpfs instead.
 
 This can be fixed by allowing Steam access to the folder _containing_ `steamapps` (in this case by `--filesystem=/mnt/external_drive/games`), or by moving the Steam library into a separate folder (e.g. `/mnt/external_drive/games/steam_games/steamapps`, with the override being `--filesystem=/mnt/external_drive/games/steam_games`).
 
