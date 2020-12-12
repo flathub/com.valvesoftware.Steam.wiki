@@ -1,4 +1,4 @@
-## I need newer Mesa for game X
+## I need newer Mesa for a new game
 See [mesa-git](https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/wikis/mesa-git)
 
 ## My game is giving strange errors about missing symbols in libraries
