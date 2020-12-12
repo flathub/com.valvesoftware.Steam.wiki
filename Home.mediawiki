@@ -44,7 +44,7 @@ There's a fairly brute algorithm in place to try to guess correct variable to se
 
 == Numbers don't look properly localized in Steam ==
 There's a hardcoded LC_NUMERIC=C. See https://github.com/flathub/com.valvesoftware.Steam/issues/62
-If you find out the crashes no longer happen with described locales, comment on the case and we workaround might get removed given sufficient testing.
+If you find out the crashes no longer happen with described locales, comment on the case and the workaround might get removed given sufficient testing.
 
 == I messed up Steam app with overrides and now it won't start ==
 User overrides are stored in ~/.local/share/flatpak/overrides/
