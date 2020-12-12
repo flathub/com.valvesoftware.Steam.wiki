@@ -54,7 +54,7 @@ User overrides are stored in <code>~/.local/share/flatpak/overrides/</code>
 == Steam shows wrong free disk space on non-default libraries ==
 This is a Steam https://github.com/ValveSoftware/steam-for-linux/issues/3881. It can happen if you give access to the library by pointing to the <code>steamapps</code> folder directly, e.g. <code>--filesystem=/mnt/external_drive/games/steamapps</code>. In this case Steam will try to read the free disk space from <code>/mnt/external_drive/games</code>, which is outside the sandbox, and will show the free disk space of the root tmpfs instead.
 
-This can be fixed by allowing Steam access to the folder _containing_ <code>steamapps</code> (in this case by <code>--filesystem=/mnt/external_drive/games</code>), or by moving the Steam library into a separate folder (e.g. <code>/mnt/external_drive/games/steam_games/steamapps</code>, with the override being <code>--filesystem=/mnt/external_drive/games/steam_games</code>).
+This can be fixed by allowing Steam access to the folder '''containing''' <code>steamapps</code> (in this case by <code>--filesystem=/mnt/external_drive/games</code>), or by moving the Steam library into a separate folder (e.g. <code>/mnt/external_drive/games/steam_games/steamapps</code>, with the override being <code>--filesystem=/mnt/external_drive/games/steam_games</code>).
 
 == I want to add external disk for Steam libraries ==
 Do this by mounting the disk outside your home, then using:
