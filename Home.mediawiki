@@ -1,7 +1,7 @@
 __TOC__
 
 == Steam Play games do not start for me ==
-There's vessel used by default with Valve's Proton builds which is incompatible with flatpak. Give Proton community build https://github.com/flathub/com.valvesoftware.Steam.CompatibilityTool.Proton#installation a try.
+There's pressure vessel used by default with Valve's Proton builds which is incompatible with flatpak. Give Proton community build https://github.com/flathub/com.valvesoftware.Steam.CompatibilityTool.Proton#installation a try.
 
 == I need newer Mesa drivers for game X ==
 See https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/wikis/mesa-git
