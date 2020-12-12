@@ -1,3 +1,6 @@
+## I need newer Mesa for game X
+See [mesa-git](https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/wikis/mesa-git)
+
 ## My game is giving strange errors about missing symbols in libraries
 The game (or in some rare cases Steam Runtime itself) is most likely bundling libraries that are incompatible with org.freedesktop.Platform. You might have noticed from Steam community in some cases LD_PRELOAD is being used to workaround cases like this. Don't worry, we have a scaling solution!
 
