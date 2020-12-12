@@ -1,5 +1,8 @@
 __TOC__
 
+== Steam Play games do not start for me ==
+There's no pressure vessel used by default with Valve's Proton builds. Take a try with community build https://github.com/flathub/com.valvesoftware.Steam.CompatibilityTool.Proton#installation
+
 == I need newer Mesa drivers for game X ==
 See https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/wikis/mesa-git
 
