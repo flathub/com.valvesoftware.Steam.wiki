@@ -49,7 +49,7 @@ There's a hardcoded LC_NUMERIC=C. See https://github.com/flathub/com.valvesoftwa
 If you find out the crashes no longer happen with described locales, comment on the case and the workaround might get removed given sufficient testing.
 
 == I messed up Steam app with overrides and now it won't start ==
-User overrides are stored in ~/.local/share/flatpak/overrides/
+User overrides are stored in <code>~/.local/share/flatpak/overrides/</code>
 
 == Steam shows wrong free disk space on non-default libraries ==
 This is a Steam https://github.com/ValveSoftware/steam-for-linux/issues/3881. It can happen if you give access to the library by pointing to the <code>steamapps</code> folder directly, e.g. <code>--filesystem=/mnt/external_drive/games/steamapps</code>. In this case Steam will try to read the free disk space from <code>/mnt/external_drive/games</code>, which is outside the sandbox, and will show the free disk space of the root tmpfs instead.
@@ -65,17 +65,17 @@ to expose the disk to Flatpak. Then directly in Steam add the other location as 
 
 Note that if you hit this FAQ section due to an error message and were previously using real home with the app, you may need to fix some directories manually. The application cannot fix anything, it was never supposed to have access to your real home directory to begin with:
 
-$HOME/.config vs $HOME/.var/app/com.valvesoftware.Steam/.config
+<code>$HOME/.config</code> vs <code>$HOME/.var/app/com.valvesoftware.Steam/.config</code>
 
-$HOME/.local/share/ vs $HOME/.var/app/com.valvesoftware.Steam/.local/share
+<code>$HOME/.local/share/</code> vs <code>$HOME/.var/app/com.valvesoftware.Steam/.local/share</code>
 
-$HOME/.cache vs $HOME/.var/app/com.valvesoftware.Steam/.cache
+<code>$HOME/.cache</code> vs <code>$HOME/.var/app/com.valvesoftware.Steam/.cache</code>
 
 The third one should contain only non-persistent data, the second one contains all your games in addition to potentially save game data. The first one may contain save game data. If games were writing to non-standard directories outside XDG directories, no general advice for relocating data can be provided.
 
 == System Tray icons for Steam are missing ==
 Try: <code>ln -s ~/.var/app/com.valvesoftware.Steam/.local/share/Steam ~/.local/share/Steam</code>.
-Possible explanation: systray is looking for the icons in ~/.local/share/Steam (same as in "bare-metal" version); but flatpaks are installed under .var/app/.
+Possible explanation: systray is looking for the icons in <code>~/.local/share/Steam</code> (same as in "bare-metal" version); but flatpaks are installed under .var/app/.
 
 == My issue is not related with anything listed here ==
 Also search for https://help.steampowered.com/ for tips. Do make sure to primarily file issues to https://github.com/flathub/com.valvesoftware.Steam/issues
