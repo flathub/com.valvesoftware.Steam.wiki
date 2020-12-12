@@ -1,3 +1,4 @@
+[Headers](#headers)
 ## I need newer Mesa drivers for game X
 See [mesa-git](https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/wikis/mesa-git)
 
