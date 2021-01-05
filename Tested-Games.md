@@ -113,7 +113,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | SpaceChem | **Y** | intel | @pablox-cl | Perfect
 | SpeedRunners | **Y** | intel | @jjardon |
 | StarConflict| **Partial**| intel| @akosiaris| Game crashes after having reached a certain level and trying to play other than the basic missions
-| Stellaris | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable. Must continuously run `bspc node 0x... --state fullscreen`
+| Stellaris | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable; must set Stellaris' game window to be "windowed"
 | Sunless Sea | **Y** | amdgpu | sat3ll |
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
 | Super Time Force Ultra | **Y** | intel | @jurf 
