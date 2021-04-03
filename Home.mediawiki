@@ -3,6 +3,8 @@ __TOC__
 == Steam Play games do not start for me ==
 There's pressure vessel used by default with Valve's Proton builds which is incompatible with flatpak. Give Proton community build https://github.com/flathub/com.valvesoftware.Steam.CompatibilityTool.Proton#installation a try.
 
+You will also see Proton "Community edition" built for flatpak from gnome-software as "complement/extension" in steam app. Once installed go to preferences -> Steam play and change the compatibility tool to use the Proton community eddition.
+
 == Newer Mesa is required for running my game ==
 See https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/wikis/mesa-git
 
