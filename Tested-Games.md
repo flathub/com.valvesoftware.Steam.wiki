@@ -34,7 +34,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | Cities: Skylines | **N**,  **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Doesn't Open ``*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***``. Perfect on Nvidia 396.24 (OpenSUSE Leap15)
 | Civilization V | **Partial**, **Partial** | intel, nvidia | @jurf, @cheese, user5145 | (nvidia) Crackling sound at first run. (intel) No text in GUI. (No text at fisrt run. Text appears since second run. @cheese)
-| Civilization VI| **Y** | nvidia | @david.waterworth | Perfect
+| Civilization VI| **Y** | nvidia | @david-waterworth | Perfect
 | Civilization Beyond Earth| **Y** | nvidia | djviking775 | Perfect
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***``
