@@ -99,6 +99,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Planetary Annihilation: TITANS | **N** | intel | @pablox-cl | Throws error code basil, even when the integrity is checked as suggested by their FAQ.
 | Portal | **Y** | intel | @Exalm | Perfect
 | Portal 2 | **Y** | nvidia-387.22 | @Clind99 | Minor display bug in some menu writings and on-screen keys indications 
+| Railway Empire | **Y** | nvidia-460-73-01 | @david-waterworth |
 | Ravenfield | **Y** | intel | @lexruee |
 | Resident Evil 2 | **N** | amd | @m0nt3sh0t | Rendering issues with RADV needs Mesa 18.3.3 or newer to resolve, otherwise the game would work fine. Game launches correctly with mfplat work arounds.
 | Revenge of the Titans | **N** | any | @Alexander-Wilms | java.lang.UnsatisfiedLinkError: /home/[...]/steamapps/common/Revenge of the Titans/lib/i386/libawt_xawt.so: libXext.so.6: cannot open shared object file: No such file or directory |
