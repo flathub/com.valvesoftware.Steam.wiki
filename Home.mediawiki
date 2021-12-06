@@ -3,9 +3,11 @@ __TOC__
 == Steam Play games do not start for me ==
 There's pressure vessel used by default with Valve's Proton builds which uses its own sandboxing that is incompatible with old flatpak. flatpak 1.12 or newer is required. flatpak must be set up to user user namespaces (no suid), otherwise Steam Play will not work.
 
+== Black screen in Steam Store ==
+There may be an incompatibility issue between runtime libraries and Steam. Please make sure Steam is updated through instructions from https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/merge_requests/6813
+
 == Missing libc.so.6 with beta branch==
 Please make sure you have followed instructions in https://github.com/flathub/com.valvesoftware.Steam/wiki/Using-beta-branch-of-this-app
-
 
 == Newer Mesa is required for running my game ==
 See https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/wikis/mesa-git
