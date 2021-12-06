@@ -5,6 +5,10 @@ There's pressure vessel used by default with Valve's Proton builds which is inco
 
 You will also see "Proton (community build)" for flatpak from gnome-software as "complement/extension" in steam app. Once installed go to preferences -> Steam play and change the compatibility tool to use the Proton community eddition.
 
+== Missing libc.so.6 with beta branch==
+Please make sure you have followed instructions in https://github.com/flathub/com.valvesoftware.Steam/wiki/Using-beta-branch-of-this-app
+
+
 == Newer Mesa is required for running my game ==
 See https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/wikis/mesa-git
 
