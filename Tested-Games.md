@@ -11,6 +11,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |Arma 3 | **Y** | amdgpu, nvidia-410-78 | gerry, @har9862 | Perfect
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
 | Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open `Error in ./Audiosurf2.x86_64': munmap_chunk(): invalid pointer: 0x00007f5dfdd8ef40`
+| Avicii Invector | **N** | nvidia-495-44 | CTristan | Initial intro level plays fine, but when at the main menu selecting either Singleplayer or Multiplayer just shows a constantly-looping background and controls lock up. [Issue #847](https://github.com/flathub/com.valvesoftware.Steam/issues/847)
 | Awesomenauts | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
 | Baba is You | **Y** | amdgpu | @moviuro | Perfect
 | Badland | **Y** | amdgpu | gerry | Perfect
