@@ -1,7 +1,7 @@
 __TOC__
 
 == Steam Play games do not start for me ==
-There's pressure vessel used by default with Valve's Proton builds which uses its own runtime container that is incompatible with old flatpak. flatpak 1.12 or newer is required. flatpak must be set up to user user namespaces (no suid), otherwise Steam Play will not work.
+There's pressure vessel used by default with Valve's Proton builds which uses its own runtime container that is incompatible with old flatpak. flatpak 1.12 or newer is required. flatpak must be set up to use user namespaces (no suid), otherwise Steam Play will not work.
 
 == Black screen in Steam Store ==
 There may be an incompatibility issue between runtime libraries and Steam. Please make sure Steam is updated through instructions from https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/merge_requests/6813
