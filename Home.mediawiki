@@ -46,7 +46,7 @@ Most controllers require udev rules installed on the host to be usable. The Flat
 
 Controller emulation / remapping ("Controller Configuration" in the big picture menu) can block a games access to real controllers in favour of a virtual "Microsoft X-Box 360 pad". The virtual controller only works when the game window is focused. The creation of the virtual controller can fail, with the error <code>Couldn't initialize virtual gamepad: Couldn't open /dev/uinput for writing</code> printed in the terminal. This can be fixed by giving your user write access to <code>/dev/uinput</code>.
 
-You can try to install <code>steam-devices</code> package in your distribution to add the rules. In Ubuntu and OpenSuse it's already available in official repos and in fedora you can use https://copr.fedorainfracloud.org/coprs/dazld/steam-devices/, package not required if you already installed steam package from rpmfusion as that package already adds the rules.
+You can try to install <code>steam-devices</code> package in your distribution to add the rules. In Ubuntu and OpenSuse it's already available in official repos and in fedora you can use `steam-devices` from RPM Fusion Nonfree, package not required if you already installed steam package from rpmfusion as that package already adds the rules.
 
 == bwrap: Can't make symlink at $HOME/... ==
 Symlinks in home directory are not supported. See: https://github.com/flatpak/flatpak/issues/1658 for Flatpak issue.
