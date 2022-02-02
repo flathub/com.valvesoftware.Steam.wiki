@@ -1,0 +1,1 @@
+I have been trying to run the steam after installing the steam in popos but it does not open. But when I redirect the link from browser it opens. It is weird can any one help?
