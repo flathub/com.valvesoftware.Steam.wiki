@@ -133,6 +133,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Torchlight 2 | **N** | amdgpu, nvidia-410-57 | @pshpsh, user5145 | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
 | Transistor | **Y** | amdgpu | sat3ll |
 | TrackMania Nations Forever | **Partial** | intel | @akosiaris | Game crashes when trying to start a race.
+| TUNIC | **Y** | intel | @reacocard | Runs well with proton 7.0-1 except for "Fullscreen" mode which gets slow and crashy if you tab out. Use "Borderless" or "Windowed" mode to avoid this.
 | Turmoil | **Y** | intel | @jjardon |
 | Two Point Hospital | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
