@@ -97,7 +97,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Opus Magnum | **Y** | intel | @pablox-cl | Perfect
 | Outland | **Y** | intel | @jjardon |
 | Overcooked! 2 | **Y** | intel | @jjardon |
-| Paper, Please | **Y** | intel | @lollofra | Perfect
+| Papers, Please | **Y** | intel | @lollofra | Perfect
 | Path of Exile | **Y** | intel, amdgpu | @henfen, @moviuro | Perfect
 | Planetary Annihilation: TITANS | **N** | intel | @pablox-cl | Throws error code basil, even when the integrity is checked as suggested by their FAQ.
 | Portal | **Y** | intel | @Exalm | Perfect
