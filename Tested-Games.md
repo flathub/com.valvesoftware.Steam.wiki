@@ -8,6 +8,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |Amnesia: A Machine for Pigs | **Y** | amdgpu | gerry | Perfect
 |Amnesia: The Dark Descent | **Y** | amdgpu | gerry | Perfect
 |Antichamber | **Y** | intel | @joaquimrocha | Took a bit to load (GNOME warned about the irresponsiveness), but then it loaded and was fine.
+|Apex Legends | **Y** | amdgpu | MetalNeo | Perfect
 |Arma 3 | **Y** | amdgpu, nvidia-410-78 | gerry, @har9862 | Perfect
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
 | Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open `Error in ./Audiosurf2.x86_64': munmap_chunk(): invalid pointer: 0x00007f5dfdd8ef40`
