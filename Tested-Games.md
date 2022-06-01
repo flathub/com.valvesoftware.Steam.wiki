@@ -120,6 +120,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | StarConflict| **Partial**| intel| @akosiaris| Game crashes after having reached a certain level and trying to play other than the basic missions
 | Steins;Gate | **Y** | nvidia-465-31 | @drwhattheheck | Runs with Proton 3.16 and Proton 5.0, but crashes if using the [Steam Improvement Patch](http://sonome.dareno.me/projects/sghd.html)
 | Stellaris | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable; must set Stellaris' game window to be "windowed"
+| Stumble Guys | **Y** | amdgpu | @rmnscnce |
 | Sunless Sea | **Y** | amdgpu | sat3ll |
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
 | Super Time Force Ultra | **Y** | intel | @jurf 
