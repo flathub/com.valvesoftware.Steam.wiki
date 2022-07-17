@@ -125,7 +125,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
 | Super Time Force Ultra | **Y** | intel | @jurf 
 | Surviving Mars | **Y** | nvidia-410-78 | @har9862 | Perfect
-| Team Fortress 2 | **Y** | nvidia-381-22 | @mople71 |
+| Team Fortress 2 | **Y** | nvidia-381-22, nvidia-515-57 | @mople71, @overwatcheddude |
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
 | The Talos Principle | **Y** | amdgpu | sat3ll |
 | TIS-100 | **Y** | intel | @pablox-cl | Perfect
