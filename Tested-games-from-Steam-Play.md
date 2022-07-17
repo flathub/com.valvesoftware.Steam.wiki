@@ -25,6 +25,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[My Little Farmies](https://store.steampowered.com/app/789100/My_Little_Farmies)|**Y**|Intel/AMD|Proton|@LeandoStanger| Perfect|
 |[My Sunny Resort](https://store.steampowered.com/app/821610)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[NieR:Automata™](https://store.steampowered.com/app/524220)|**Y**|AMD|Proton|@sat3ll|Perfect|
+|[Old School RuneScape](https://store.steampowered.com/app/1343370/)|**Y**|nvidia-515-57|Proton|@overwatcheddude|Perfect|
 |[PRO EVOLUTION SOCCER 2018](https://store.steampowered.com/app/592580)|**Y**|AMD|Proton| @pablodav| Perfect on a window|
 |[SoulCalibur VI](https://store.steampowered.com/app/544750)|**Y**|Nvidia|Proton|@HugLifeTiZ|Requires Proton 5.13 or higher via community build|
 |[Stonies](https://store.steampowered.com/app/788470)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
