@@ -32,6 +32,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Borderlands: The Pre-Sequel | **Y** | amdgpu | @moviuro | Perfect, not tested multiplayer game
 | Broforce | **Y**, **Y** (nvidia) | intel, nvidia-390-77 | @lexruee, Pshemas |
 | Broforce | **N** | amdgpu | gerry | Doesn't Open ``Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520``
+| Broken Sword 5 - the Serpent's Curse | **Y** | amdgpu | @AsciiWolf | Perfect
 | The Cave | **Y** | amdgpu | gerry | Perfect
 | Chaos Reborn | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | Cities: Skylines | **N**,  **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Doesn't Open ``*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***``. Perfect on Nvidia 396.24 (OpenSUSE Leap15)
@@ -83,6 +84,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Keep talking and ... | **Y** | nvidia-387.22 | @Clind99 | Perfect 
 | Ken Follett's The Pillars of Earth | **Y** | intel | @pablox-cl | Perfect
 | Kerbal Space Program | **Y** | intel | @akosiaris | Perfect
+| Left 4 Dead 2 | **Y** | amdgpu | @AsciiWolf | Perfect
 | LIMBO | **Y** | intel, nvidia | @cheese, user5145 |Perfect 
 | LISA | **Y** | intel | @pablox-cl | Has some issues with font rendering. Can be workaround with `--solidFonts=true` in launch options. See [here](https://steamcommunity.com/app/335670/discussions/0/611696927917960741/) for more information and other possible alternatives. 
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
@@ -92,6 +94,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
 | Neverwinter Nights: Enhanced Edition | **N** | intel | MrSAndersson | Crash on start and spits out a debug file |
 | Nier:Automata | **N** | amdgpu | @moviuro | Host lockup. Must hardware reset.
+| Night in the Woods | **Y** | amdgpu | @AsciiWolf | Perfect
 | Northgard | **Y** | intel | i84c0re |
 | Nuclear Throne | **Y** | intel | @jurf |
 | Opus Magnum | **Y** | intel | @pablox-cl | Perfect
