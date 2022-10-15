@@ -13,6 +13,8 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Command & Conquer™ Remastered Collection](https://store.steampowered.com/app/1213210) | **Y** | Nvidia | Proton | @LLNet | Single play work perfect.|
 |[Deus Ex: The Fall](https://store.steampowered.com/app/258180)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[DOOM](https://store.steampowered.com/app/379720/DOOM)|**Y**|AMD|Proton|@sat3ll|Perfect|
+|[Forza Horizon 4](https://store.steampowered.com/app/1293830/Forza_Horizon_4/)|**N**|AMD|Proton|@AsciiWolf|Doesn't Open. wine64-preloader coredumps on startup|
+|[Forza Horizon 5](https://store.steampowered.com/app/1551360/Forza_Horizon_5/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Grand Theft Auto III](https://store.steampowered.com/app/12100)|**Y**|Intel/AMD|Proton|@LeandoStanger| Perfect|
 |[Grand Theft Auto: San Andreas](https://store.steampowered.com/app/12120/Grand_Theft_Auto_San_Andreas)|**Y**|Intel/AMD|Proton|@LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
 |[Horse Farm](https://store.steampowered.com/app/821670)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
@@ -30,6 +32,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[SoulCalibur VI](https://store.steampowered.com/app/544750)|**Y**|Nvidia|Proton|@HugLifeTiZ|Requires Proton 5.13 or higher via community build|
 |[Stonies](https://store.steampowered.com/app/788470)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[Tactical Monsters Rumble Arena](https://store.steampowered.com/app/705220)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
+|[The Witcher 3: Wild Hunt](https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Titan Souls](https://store.steampowered.com/app/297130)|**Y**|Intel|Proton| @Alexander-Wilms | |
 |[Uptasia](https://store.steampowered.com/app/719730)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[Warhammer 40,000: Dawn of War - Soulstorm](https://store.steampowered.com/app/9450)|**Y**|Nvidia|Proton| @Pshemas| Perfect|
