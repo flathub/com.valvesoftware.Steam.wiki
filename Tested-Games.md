@@ -49,6 +49,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Dead Cells | **Y** | intel | @johnchristopher | Perfect
 | Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
 | Deus Ex: Mankind Divided | **Y**, **Y** | amdgpu, nvidia-390-77 | gerry, Pshemas | Perfect
+| DiRT 4 | **Y** | amdgpu | @AsciiWolf | Perfect
 | DiRT Rally | **Y** | amdgpu | gerry | Perfect
 | Distance | **Y** | amdgpu | etam | Perfect
 | Divinity: Original Sin | **Partial** | amdgpu | gerry | It works but requires hacks regardless of flatpak or not. Might be wise to ignore testing this.
@@ -59,11 +60,9 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Dreamfall Chapters | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Dying Light | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Seems broken on amdgpu regardless.
 | Dustforce | **Y** | nvidia-381-22 | @mople71 |
-| Elite Dangerous | **Partial** | intel | akosiaris | Game starts and training works, but normal gameplay crushes. Proton is required.
 | Empire: Total War | **Partial** | amdgpu | gerry | Everything is fine but fonts aren't legible
 | Europa Universalis IV | **Y** | amdgpu | gerry | Perfect
 | Endless Sky | **Y** | intel | @akosiaris | Perfect
-| EVE Online | **Y** | intel | @akosiaris | Perfect
 | Faeria | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
 | FTL: Faster Than Light | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Game Dev Tycoon | **N** | nvidia | user5145 | libgtk-x11-2.0.so.0: cannot open shared object file: No such file or directory, [fix](../issues/206#issuecomment-423432219)
@@ -71,7 +70,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | GoldSource games (Half-Life 1, Counter-Strike 1.6, etc.) | **Y** | amd, intel | @ster (amd), @lexruee (intel) |
 | Grim Fandango remastered | **Y** | amd | @nanonyme | 
 | Grow Home | **N** | amdgpu | gerry | Doesn't Open `error while loading shared libraries: libGLU.so.1: cannot open shared object file: No such file or directory`
-| Grand Theft Auto V | **Y** | nvidia-410-78 | @har9862 | Perfect (Steam Play – Proton 3.16-6)
 | Half-Life | **Y** | intel | @jurf |
 | Half-Life 2 | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Hearts of Iron IV | **Y** | amdgpu | sat3ll |
@@ -89,11 +87,10 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | LISA | **Y** | intel | @pablox-cl | Has some issues with font rendering. Can be workaround with `--solidFonts=true` in launch options. See [here](https://steamcommunity.com/app/335670/discussions/0/611696927917960741/) for more information and other possible alternatives. 
 | Little Racers STREET | **N** | nvidia-381-22 | @TingPing | GL related crash in XNA. [Possible workaround](https://www.reddit.com/r/linux_gaming/comments/6ti5b1/little_racers_street_doesnt_even_start/?st=j6bgg8bm&sh=7afa0db1) |
 | LUFTRAUSERS | **Y** | intel | @jurf |
-| MadMax | **Y** | nvidia-390-77, nvidia-410-78 | Pshemas, @har9862 | Vulkan version works too.
+| Mad Max | **Y** | nvidia-390-77, nvidia-410-78 | Pshemas, @har9862 | Vulkan version works too.
 | Middle-Earth: Shadow of Mordor | **Y** | nvidia-381-22 | @TingPing |
 | Mini Metro | **Y** | nvidia-396-51 | @Amosar | Perfect
 | Neverwinter Nights: Enhanced Edition | **N** | intel | MrSAndersson | Crash on start and spits out a debug file |
-| Nier:Automata | **N** | amdgpu | @moviuro | Host lockup. Must hardware reset.
 | Night in the Woods | **Y** | amdgpu | @AsciiWolf | Perfect
 | Northgard | **Y** | intel | i84c0re |
 | Nuclear Throne | **Y** | intel | @jurf |
@@ -107,6 +104,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Portal 2 | **Y** | nvidia-387.22 | @Clind99 | Minor display bug in some menu writings and on-screen keys indications 
 | Railway Empire | **Y** | nvidia-460-73-01 | @david-waterworth |
 | Ravenfield | **Y** | intel | @lexruee |
+| Red Eclipse | **Y** | amdgpu | @AsciiWolf | Perfect
 | Resident Evil 2 | **N** | amd | @m0nt3sh0t | Rendering issues with RADV needs Mesa 18.3.3 or newer to resolve, otherwise the game would work fine. Game launches correctly with mfplat work arounds.
 | Revenge of the Titans | **N** | any | @Alexander-Wilms | java.lang.UnsatisfiedLinkError: /home/[...]/steamapps/common/Revenge of the Titans/lib/i386/libawt_xawt.so: libXext.so.6: cannot open shared object file: No such file or directory |
 | Rimworld | **Y** | amdgpu | @EspadaV8 |  |
@@ -122,7 +120,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | SpeedRunners | **Y** | intel | @jjardon |
 | Splitgate | **Y** | amdgpu | @AsciiWolf | Perfect
 | StarConflict| **Partial**| intel| @akosiaris| Game crashes after having reached a certain level and trying to play other than the basic missions
-| Steins;Gate | **Y** | nvidia-465-31 | @drwhattheheck | Runs with Proton 3.16 and Proton 5.0, but crashes if using the [Steam Improvement Patch](http://sonome.dareno.me/projects/sghd.html)
 | Stellaris | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable; must set Stellaris' game window to be "windowed"
 | Stumble Guys | **Y** | amdgpu | @rmnscnce |
 | Sunless Sea | **Y** | amdgpu | sat3ll |
@@ -137,11 +134,10 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
 | Torchlight 2 | **N** | amdgpu, nvidia-410-57 | @pshpsh, user5145 | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
 | Transistor | **Y** | amdgpu | sat3ll |
-| TrackMania Nations Forever | **Partial** | intel | @akosiaris | Game crashes when trying to start a race.
-| TUNIC | **Y** | intel | @reacocard | Runs well with proton 7.0-1 except for "Fullscreen" mode which gets slow and crashy if you tab out. Use "Borderless" or "Windowed" mode to avoid this.
 | Turmoil | **Y** | intel | @jjardon |
 | Two Point Hospital | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Unturned | **Y** | nvidia-381-22 | @mople71 |
+| Valheim | **Y** | amdgpu | @AsciiWolf | Perfect
 | Wasteland 2 Directors Cut | **Y** | nvidia-390-87, amdgpu | @good-old-music, @moviuro |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
 | Worms W.M.D | **Y** | intel | i84c0re | [#252](https://github.com/flathub/com.valvesoftware.Steam/issues/252) |
