@@ -4,12 +4,11 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
-|Alien Isolation | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24, nvidia-410-78 | gerry, Pshemas, @har9862 | Doesn't Open `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
-|Amnesia: A Machine for Pigs | **Y** | amdgpu | gerry | Perfect
-|Amnesia: The Dark Descent | **Y** | amdgpu | gerry | Perfect
-|Antichamber | **Y** | intel | @joaquimrocha | Took a bit to load (GNOME warned about the irresponsiveness), but then it loaded and was fine.
-|Apex Legends | **Y** | amdgpu | MetalNeo | Perfect
-|Arma 3 | **Y** | amdgpu, nvidia-410-78 | gerry, @har9862 | Perfect
+| Alien Isolation | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24, nvidia-410-78 | gerry, Pshemas, @har9862 | Doesn't Open `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
+| Amnesia: A Machine for Pigs | **Y** | amdgpu | gerry | Perfect
+| Amnesia: The Dark Descent | **Y** | amdgpu | gerry | Perfect
+| Antichamber | **Y** | intel | @joaquimrocha | Took a bit to load (GNOME warned about the irresponsiveness), but then it loaded and was fine.
+| Arma 3 | **Y** | amdgpu, nvidia-410-78 | gerry, @har9862 | Perfect
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
 | Audiosurf 2 | **N** | amdgpu | gerry | Doesn't Open `Error in ./Audiosurf2.x86_64': munmap_chunk(): invalid pointer: 0x00007f5dfdd8ef40`
 | Avicii Invector | **N** | nvidia-495-44 | CTristan | Initial intro level plays fine, but when at the main menu selecting either Singleplayer or Multiplayer just shows a constantly-looping background and controls lock up. [Issue #847](https://github.com/flathub/com.valvesoftware.Steam/issues/847)
