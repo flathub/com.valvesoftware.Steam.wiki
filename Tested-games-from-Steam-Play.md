@@ -24,9 +24,11 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Grand Theft Auto V](https://store.steampowered.com/app/271590/Grand_Theft_Auto_V/)|**Y**|nvidia-410-78|Proton|@har9862|Perfect (Proton 3.16-6)|
 |[Guild Wars 2](https://store.steampowered.com/app/1284210/Guild_Wars_2/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Horse Farm](https://store.steampowered.com/app/821670)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
+|[Kingdom Come: Deliverance](https://store.steampowered.com/app/379430/Kingdom_Come_Deliverance/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[League of Pirates](https://store.steampowered.com/app/719720)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[Left 4 Dead](https://store.steampowered.com/app/500)|**Y**|Intel/AMD|Proton| @LeandoStanger| Perfect|
 |[The Legend of Korra](https://store.steampowered.com/app/281690)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
+|[Mafia: Definitive Edition](https://store.steampowered.com/app/1030840/Mafia_Definitive_Edition/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Midnight Club 2](https://store.steampowered.com/app/12160)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[My Free Farm 2](https://store.steampowered.com/app/799240)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[My Free Zoo](https://store.steampowered.com/app/694130)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
