@@ -63,7 +63,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Endless Sky | **Y** | intel | @akosiaris | Perfect
 | EVE Online | **Y** | intel | @akosiaris | Perfect
 | Faeria | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
-| Forza Horizon 4 | **N** | amdgpu | @AsciiWolf | Doesn't Open. wine64-preloader coredumps on startup
 | FTL: Faster Than Light | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Game Dev Tycoon | **N** | nvidia | user5145 | libgtk-x11-2.0.so.0: cannot open shared object file: No such file or directory, [fix](../issues/206#issuecomment-423432219)
 | GRID Autosport | **Y** | amdgpu, nvidia-435-17 | gerry, @qcloutier | 
@@ -129,7 +128,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
 | The Talos Principle | **Y** | amdgpu | sat3ll |
 | TIS-100 | **Y** | intel | @pablox-cl | Perfect
-| The Witcher 3: Wild Hunt | **Y** | amdgpu | @AsciiWolf | Perfect
 | Thomas Was Alone | **Y** | intel | @jurf |
 | Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
 | Torchlight 2 | **N** | amdgpu, nvidia-410-57 | @pshpsh, user5145 | libfontconfig error (solution [here](../issues/95#issuecomment-397760877))
