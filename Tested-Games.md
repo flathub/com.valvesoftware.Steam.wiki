@@ -43,6 +43,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
 | CS:GO | **Y** | amdgpu, intel | gerry (amdgpu), ernestask (intel) | Perfect
 | CS2D | **Y** | intel | @akosiaris | Perfect
+| Crash Drive 3 | **Y** | amdgpu | @AsciiWolf | Perfect
 | Crusader Kings II | **Y** | amdgpu | gerry | Perfect
 | Dead Cells | **Y** | intel | @johnchristopher | Perfect
 | Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
@@ -116,6 +117,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
 | SpaceChem | **Y** | intel | @pablox-cl | Perfect
 | SpeedRunners | **Y** | intel | @jjardon |
+| Splitgate | **Y** | amdgpu | @AsciiWolf | Perfect
 | StarConflict| **Partial**| intel| @akosiaris| Game crashes after having reached a certain level and trying to play other than the basic missions
 | Steins;Gate | **Y** | nvidia-465-31 | @drwhattheheck | Runs with Proton 3.16 and Proton 5.0, but crashes if using the [Steam Improvement Patch](http://sonome.dareno.me/projects/sghd.html)
 | Stellaris | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable; must set Stellaris' game window to be "windowed"
