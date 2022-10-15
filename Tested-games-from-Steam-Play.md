@@ -34,6 +34,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[SoulCalibur VI](https://store.steampowered.com/app/544750)|**Y**|Nvidia|Proton|@HugLifeTiZ|Requires Proton 5.13 or higher via community build|
 |[Stonies](https://store.steampowered.com/app/788470)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[Tactical Monsters Rumble Arena](https://store.steampowered.com/app/705220)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
+|[The Elder Scrolls V: Skyrim](https://store.steampowered.com/app/72850/The_Elder_Scrolls_V_Skyrim/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[The Witcher 3: Wild Hunt](https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Titan Souls](https://store.steampowered.com/app/297130)|**Y**|Intel|Proton| @Alexander-Wilms | |
 |[Uptasia](https://store.steampowered.com/app/719730)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
