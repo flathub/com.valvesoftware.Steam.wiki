@@ -11,12 +11,14 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[BioShock](https://store.steampowered.com/app/7670)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[Bully: Scholarship Edition](https://store.steampowered.com/app/12200)|**Y**|Intel/AMD|Proton|@LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
 |[Command & Conquer™ Remastered Collection](https://store.steampowered.com/app/1213210) | **Y** | Nvidia | Proton | @LLNet | Single play work perfect.|
+|[Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Deus Ex: The Fall](https://store.steampowered.com/app/258180)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[DOOM](https://store.steampowered.com/app/379720/DOOM)|**Y**|AMD|Proton|@sat3ll|Perfect|
 |[Forza Horizon 4](https://store.steampowered.com/app/1293830/Forza_Horizon_4/)|**N**|AMD|Proton|@AsciiWolf|Doesn't Open. wine64-preloader coredumps on startup|
 |[Forza Horizon 5](https://store.steampowered.com/app/1551360/Forza_Horizon_5/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Grand Theft Auto III](https://store.steampowered.com/app/12100)|**Y**|Intel/AMD|Proton|@LeandoStanger| Perfect|
 |[Grand Theft Auto: San Andreas](https://store.steampowered.com/app/12120/Grand_Theft_Auto_San_Andreas)|**Y**|Intel/AMD|Proton|@LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
+|[Guild Wars 2](https://store.steampowered.com/app/1284210/Guild_Wars_2/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Horse Farm](https://store.steampowered.com/app/821670)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[League of Pirates](https://store.steampowered.com/app/719720)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[Left 4 Dead](https://store.steampowered.com/app/500)|**Y**|Intel/AMD|Proton| @LeandoStanger| Perfect|
@@ -37,4 +39,5 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[Uptasia](https://store.steampowered.com/app/719730)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[Warhammer 40,000: Dawn of War - Soulstorm](https://store.steampowered.com/app/9450)|**Y**|Nvidia|Proton| @Pshemas| Perfect|
 |[Wauies - The Pet Shop Game](https://store.steampowered.com/app/767420)|**Y**|Intel/AMD|Proton|@LeandoStanger| Perfect|
+|[Worms Armageddon](https://store.steampowered.com/app/217200/Worms_Armageddon/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 </div>
