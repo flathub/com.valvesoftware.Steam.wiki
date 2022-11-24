@@ -7,6 +7,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Alien Isolation | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24, nvidia-410-78 | gerry, Pshemas, @har9862 | Doesn't Open `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory`
 | Amnesia: A Machine for Pigs | **Y** | amdgpu | gerry | Perfect
 | Amnesia: The Dark Descent | **Y** | amdgpu | gerry | Perfect
+| Among Us | **Y** | amdgpu | @4ndyZ | Perfect
 | Antichamber | **Y** | intel | @joaquimrocha | Took a bit to load (GNOME warned about the irresponsiveness), but then it loaded and was fine.
 | Arma 3 | **Y** | amdgpu, nvidia-410-78 | gerry, @har9862 | Perfect
 | Audiosurf 2 | **Y** | nvidia-381-22 | @TingPing |
@@ -112,6 +113,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Rocket League | **Y** | amdgpu | @verbumfeit |
 | Serious Sam Fusion 2017 | **Y** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14))
 | Shank | **Y** | amdgpu | sat3ll |
+| ShellShock Live | **Y** | amdgpu | @4ndyZ | Perfect
 | Skullgirls | **Y** | intel | ernestask |
 | Slay the Spire | **Y** | intel | MrSAndersson | Flawless
 | Source Engine games (_Half-Life 2, Counter-Strike: Source/GO, etc._) | **Y** (nvidia), **Y** (intel) | nvidia-381-22, amd, intel | @TingPing (nvidia), @ernestask (intel) |
