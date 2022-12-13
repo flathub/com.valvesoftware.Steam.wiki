@@ -1,0 +1,1 @@
+You can run `flatpak override --user --system-talk-name=org.freedesktop.NetworkManager` to allow app access to NetworkManager. Note that it means Steam has access to your WiFi and potential VPN secrets. Latter means any privacy VPN can be permanently broken.
