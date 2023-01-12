@@ -1,4 +1,4 @@
-## How install Steam Beta
+## How to install Steam Beta
 1. Install Flathub Beta
 
 **Command:**
