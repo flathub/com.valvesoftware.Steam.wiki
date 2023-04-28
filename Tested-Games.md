@@ -55,7 +55,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Divinity: Original Sin | **Partial** | amdgpu | gerry | It works but requires hacks regardless of flatpak or not. Might be wise to ignore testing this.
 | Don't Starve | **Y** | amdgpu | gerry | Perfect
 | Door Kickers | **Y** | amdgpu | gerry | Perfect
-| Dota 2 | **Y** | amdgpu | gerry | Perfect
+| Dota 2 | **Y** | amdgpu, nvidia-530-41-03 | gerry, @eyenpi | Perfect
 | Dota: Underlords | **Y** | amdgpu | @kdeleteme | Might not work with the radeon module on some older cards.
 | Dreamfall Chapters | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Dying Light | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Seems broken on amdgpu regardless.
