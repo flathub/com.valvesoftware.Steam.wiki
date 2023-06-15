@@ -38,6 +38,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[NieR:Automata™](https://store.steampowered.com/app/524220)|**Y**|AMD|Proton|@sat3ll|Perfect|
 |[Old School RuneScape](https://store.steampowered.com/app/1343370/)|**Y**|nvidia-515-57|Proton|@overwatcheddude|Perfect|
 |[PRO EVOLUTION SOCCER 2018](https://store.steampowered.com/app/592580)|**Y**|AMD|Proton| @pablodav| Perfect on a window|
+|[Snowrunner](https://store.steampowered.com/app/1465360/SnowRunner/)|**Y**|AMD|Proton|@NicolasCARPi|Works perfectly out of the box, with controller support|
 |[SoulCalibur VI](https://store.steampowered.com/app/544750)|**Y**|Nvidia|Proton|@HugLifeTiZ|Requires Proton 5.13 or higher via community build|
 |[STEINS;GATE](https://store.steampowered.com/app/412830/STEINSGATE/)|**Y**|nvidia-465-31|Proton|@drwhattheheck|Runs with Proton 3.16 and Proton 5.0, but crashes if using the [Steam Improvement Patch](http://sonome.dareno.me/projects/sghd.html)|
 |[Stonies](https://store.steampowered.com/app/788470)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
