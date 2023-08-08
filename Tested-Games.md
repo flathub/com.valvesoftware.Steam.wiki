@@ -43,7 +43,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***``
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
-| Cube Escape Collection | **Y** | intel | @XenoBino | Only works with official Proton <5.13 or community builds (without pressure-vessle).
 | CS:GO | **Y** | amdgpu, intel | gerry (amdgpu), ernestask (intel) | Perfect
 | CS2D | **Y** | intel | @akosiaris | Perfect
 | Crash Drive 3 | **Y** | amdgpu | @AsciiWolf | Perfect
@@ -115,11 +114,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Rimworld | **Y** | intel | MrSAndersson | Flawless |
 | Rise of the Tomb Raider | **Partial**, **Y** (nvidia) | amdgpu, nvidia-390-77 | @Ozymandias117, Pshemas | Requirements list Mesa 17.3.5 or newer. Does not start with default runtime. Adding org.freedesktop.Platform.GL.default runs, but slowly and with lighting glitches
 | Rocket League | **Y** | amdgpu | @verbumfeit |
-| Rusty Lake: Hotel | **Y** | intel | @XenoBino | Only works with official Proton <5.13 or community builds (without pressure-vessle).
-| Rusty Lake: Paradise | **Y** | intel | @XenoBino | Perfect
-| Rusty Lake: Paradox | **Y** | intel | @XenoBino | Sometimes doesn't start and remain until switching to any proton without pressure-vessle, running the game, then switching back to any proton version. Random and not reproducible
-| Rusty Lake: Roots | **Y** | intel | @XenoBino | Perfect
-| Samsara Room | **Y** | intel | @XenoBino | Perfect
 | Serious Sam Fusion 2017 | **Y** | amd | @sterdev | The game prompts license check failure error when trying to get to the main menu ([#14](../issues/14))
 | Shank | **Y** | amdgpu | sat3ll |
 | ShellShock Live | **Y** | amdgpu | @4ndyZ | Perfect
@@ -131,8 +125,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Splitgate | **Y** | amdgpu | @AsciiWolf | Perfect
 | StarConflict| **Partial**| intel| @akosiaris| Game crashes after having reached a certain level and trying to play other than the basic missions
 | Stellaris | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable; must set Stellaris' game window to be "windowed"
-| Stumble Guys | **Y** | amdgpu | @rmnscnce |
-| Stumble Guys | **Y** | intel | @XenoBino | Only works with official Proton <5.13 or community builds (without pressure-vessle).
 | Sven Co-op | **Y** | intel | @XenoBino | Perfect
 | Sunless Sea | **Y** | amdgpu | sat3ll |
 | Super Meat Boy | **Y** | nvidia-381-22 | @mople71 |
