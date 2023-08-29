@@ -99,6 +99,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Opus Magnum | **Y** | intel | @pablox-cl | Perfect
 | Outland | **Y** | intel | @jjardon |
 | Overcooked! 2 | **Y** | intel | @jjardon |
+| Oxygen Not Included - Spaced Out! | **N** | amdgpu | @sandorex | Freezes the system on world creation/load while spamming journal about errors `[drm:amdgpu_job_timedout [amdgpu]] *ERROR* ring gfx timeout, but soft recovered`
 | Papers, Please | **Y** | intel | @lollofra | Perfect
 | Path of Exile | **Y** | intel, amdgpu | @henfen, @moviuro | Perfect
 | Planetary Annihilation: TITANS | **N** | intel | @pablox-cl | Throws error code basil, even when the integrity is checked as suggested by their FAQ.
