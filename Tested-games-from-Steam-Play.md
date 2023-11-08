@@ -12,6 +12,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 |[BioShock](https://store.steampowered.com/app/7670)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[Bully: Scholarship Edition](https://store.steampowered.com/app/12200)|**Y**|Intel/AMD|Proton|@LeandoStanger| Playable **NOTE:** Only with Proton 3.7|
 |[Command & Conquer™ Remastered Collection](https://store.steampowered.com/app/1213210) | **Y** | Nvidia | Proton | @LLNet | Single play work perfect.|
+| [Control Ultimate Edition](https://store.steampowered.com/app/870780) | **Y** | AMD | Proton | @chardinson | Perfect
 |[Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/)|**Y**|AMD|Proton|@AsciiWolf|Perfect|
 |[Deus Ex: The Fall](https://store.steampowered.com/app/258180)|**Y**|Intel/AMD|Proton|@LeandoStanger|Perfect|
 |[DOOM](https://store.steampowered.com/app/379720/DOOM)|**Y**|AMD|Proton|@sat3ll|Perfect|
