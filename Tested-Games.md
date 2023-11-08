@@ -43,7 +43,6 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | ClusterTruck | **Y** | nvidia-381-22 | @TingPing |
 | ClusterTruck | **N** | amdgpu | gerry | Doesn't Open ``*** Error in `./Clustertruck.x86_64': free(): invalid size: 0x00007ff82401a140 ***``
 | Company of Heroes 2 | **Y** | amdgpu | gerry | Perfect
-| Control Ultimate Edition | **Y** | amdgpu | chardinson | Perfect
 | CS:GO | **Y** | amdgpu, intel | gerry (amdgpu), ernestask (intel) | Perfect
 | CS2D | **Y** | intel | @akosiaris | Perfect
 | Crash Drive 3 | **Y** | amdgpu | @AsciiWolf | Perfect
