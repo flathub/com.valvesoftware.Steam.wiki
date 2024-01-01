@@ -88,6 +88,8 @@ Note that if you hit this FAQ section due to an error message and were previousl
 
 The third one should contain only non-persistent data, the second one contains all your games in addition to potentially save game data. The first one may contain save game data. If games were writing to non-standard directories outside XDG directories, no general advice for relocating data can be provided.
 
+Some filesystems are mounted with the `noexec` option as default, so Steam does not let you use them. You can override this, by adding `exec` to the mount options.
+
 == System Tray icons for Steam are missing ==
 Try: <code>ln -s ~/.var/app/com.valvesoftware.Steam/.local/share/Steam ~/.local/share/Steam</code>.
 Possible explanation: systray is looking for the icons in <code>~/.local/share/Steam</code> (same as in "bare-metal" version); but flatpaks are installed under .var/app/.
