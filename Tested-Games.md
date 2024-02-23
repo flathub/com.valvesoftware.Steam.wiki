@@ -65,6 +65,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Europa Universalis IV | **Y** | amdgpu | gerry | Perfect
 | Endless Sky | **Y** | intel | @akosiaris | Perfect
 | Faeria | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so`
+| Farlight 84 | **Y** | nvidia-545.29.06 | joshii-h | as of the moment only tested in a tiling Window manager, there the launch option '-windowed' is required to interact with the game. will update 
 | FTL: Faster Than Light | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Game Dev Tycoon | **N** | nvidia | user5145 | libgtk-x11-2.0.so.0: cannot open shared object file: No such file or directory, [fix](../issues/206#issuecomment-423432219)
 | GRID Autosport | **Y** | amdgpu, nvidia-435-17 | gerry, @qcloutier | 
