@@ -31,6 +31,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Borderlands 2 | **Y** | nvidia-387.22, amdgpu | @Clind99, @moviuro | Perfect. @moviuro didn't try multiplayer game
 | Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Borderlands: The Pre-Sequel | **Y** | amdgpu | @moviuro | Perfect, not tested multiplayer game
+| Braid | **Y** | amdgpu | @asreich |
 | Broforce | **Y**, **Y** (nvidia) | intel, nvidia-390-77 | @lexruee, Pshemas |
 | Broforce | **N** | amdgpu | gerry | Doesn't Open ``Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520``
 | Broken Sword 5 - the Serpent's Curse | **Y** | amdgpu | @AsciiWolf | Perfect
@@ -56,7 +57,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Divinity: Original Sin | **Partial** | amdgpu | gerry | It works but requires hacks regardless of flatpak or not. Might be wise to ignore testing this.
 | Don't Starve | **Y** | amdgpu | gerry | Perfect
 | Door Kickers | **Y** | amdgpu | gerry | Perfect
-| Dota 2 | **Y** | amdgpu, nvidia-530-41-03 | gerry, @eyenpi | Perfect
+| Dota 2 | **Y** | amdgpu, nvidia-530-41-03 | gerry, @eyenpi, @asreich | Perfect
 | Dota: Underlords | **Y** | amdgpu | @kdeleteme | Might not work with the radeon module on some older cards.
 | Dreamfall Chapters | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Dying Light | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Seems broken on amdgpu regardless.
@@ -75,12 +76,13 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Half-Life | **Y** | intel | @jurf |
 | Half-Life 2 | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Hearts of Iron IV | **Y** | amdgpu | sat3ll |
+| HIVESWAP: ACT 1 | **Y** | intel | @pablox-cl | Perfect
+| Hollow Knight | **Y** | amdgpu | @asreich |
+| Hotline Miami | **Y** | amd | @sterdev |
+| Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
 | Ironclad Tactics | **Y** | intel | @pablox-cl | Perfect
 | Invisible Inc. | **Y** | nvidia-390-77 | Pshemas | 
-| HIVESWAP: ACT 1 | **Y** | intel | @pablox-cl | Perfect
-| Hotline Miami | **Y** | amd | @sterdev |
-| Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Keep talking and ... | **Y** | nvidia-387.22 | @Clind99 | Perfect 
 | Ken Follett's The Pillars of Earth | **Y** | intel | @pablox-cl | Perfect
 | Kerbal Space Program | **Y** | intel | @akosiaris | Perfect
@@ -134,7 +136,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Surviving Mars | **Y** | nvidia-410-78 | @har9862 | Perfect
 | Team Fortress 2 | **Y** | nvidia-381-22, nvidia-515-57 | @mople71, @overwatcheddude |
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
-| The Talos Principle | **Y** | amdgpu | sat3ll |
+| The Talos Principle | **Y** | amdgpu | sat3ll, @asreich |
 | TIS-100 | **Y** | intel | @pablox-cl | Perfect
 | Thomas Was Alone | **Y** | intel | @jurf |
 | Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
