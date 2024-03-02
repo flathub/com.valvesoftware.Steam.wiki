@@ -1,3 +1,7 @@
+This is not an exhaustive list but should give a rough idea of common problems with native games (for non-native games please use the [Steam Play list](https://github.com/flathub/com.valvesoftware.Steam/wiki/Tested-games-from-Steam-Play)). Anybody can extend this list but try to keep sorted and add notes why a game doesn't work or reference issues opened over it.
+
+Nvidia users can get the driver version from flatpak --gl-drivers. Intel/AMD users can just use intel and amd for now.
+
 | Game | Works | Driver | Tester | Notes |
 | ---- | :---: | ------ | ------ | ----- |
 | Alien Isolation | **N**, **Y** (nvidia) | amdgpu, nvidia-396-24, nvidia-410-78 | gerry, Pshemas, @har9862 | Doesn't Open `error while loading shared libraries: libjpeg.so.8: cannot open shared object file: No such file or directory` |
