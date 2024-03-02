@@ -31,7 +31,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Borderlands 2 | **Y** | nvidia-387.22, amdgpu | @Clind99, @moviuro | Perfect. @moviuro didn't try multiplayer game
 | Borderlands: The Pre-Sequel | **Partial** | nvidia-381-22 | @taea00 | Crashing during download at the start screen, but if it is offline the game seems to run fine
 | Borderlands: The Pre-Sequel | **Y** | amdgpu | @moviuro | Perfect, not tested multiplayer game
-| Braid | **Y** | amdgpu | @asreich |
+| Braid | **Y** | amdgpu | @asreich | Perfect
 | Broforce | **Y**, **Y** (nvidia) | intel, nvidia-390-77 | @lexruee, Pshemas |
 | Broforce | **N** | amdgpu | gerry | Doesn't Open ``Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520``
 | Broken Sword 5 - the Serpent's Curse | **Y** | amdgpu | @AsciiWolf | Perfect
@@ -48,6 +48,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | CS2D | **Y** | intel | @akosiaris | Perfect
 | Crash Drive 3 | **Y** | amdgpu | @AsciiWolf | Perfect
 | Crusader Kings II | **Y** | amdgpu | gerry | Perfect
+| Darkest Dungeon | **Y** | amdgpu | @asreich | Perfect
 | Dead Cells | **Y** | intel | @johnchristopher | Perfect
 | Descent: Underground | **N** | amdgpu | gerry | Doesn't Open
 | Deus Ex: Mankind Divided | **Y**, **Y** | amdgpu, nvidia-390-77 | gerry, Pshemas | Perfect
@@ -77,7 +78,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Half-Life 2 | **Y** | amdgpu, nvidia | gerry, user5145 | Perfect
 | Hearts of Iron IV | **Y** | amdgpu | sat3ll |
 | HIVESWAP: ACT 1 | **Y** | intel | @pablox-cl | Perfect
-| Hollow Knight | **Y** | amdgpu | @asreich |
+| Hollow Knight | **Y** | amdgpu | @asreich | Perfect
 | Hotline Miami | **Y** | amd | @sterdev |
 | Hotline Miami 2: Wrong Number | **Y** | amd | @sterdev |
 | Insurgency | **Partial** | amdgpu | gerry | Seems to work ok but fps seems lower. 
@@ -137,6 +138,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Team Fortress 2 | **Y** | nvidia-381-22, nvidia-515-57 | @mople71, @overwatcheddude |
 | Terraria | **Y** | nvidia-381-22 | @mople71 |
 | The Talos Principle | **Y** | amdgpu | sat3ll, @asreich |
+| This War of Mine | **Y** | amdgpu | @asreich | Perfect
 | TIS-100 | **Y** | intel | @pablox-cl | Perfect
 | Thomas Was Alone | **Y** | intel | @jurf |
 | Tomb Raider | **Y** (nvidia) | nvidia-381-22| @feaneron (nvidia) | 
@@ -149,7 +151,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | Wasteland 2 Directors Cut | **Y** | nvidia-390-87, amdgpu | @good-old-music, @moviuro |
 | World of Goo | **Y** | nvidia-381-22, intel | @mople71, @jurf |
 | Worms W.M.D | **Y** | intel | i84c0re | [#252](https://github.com/flathub/com.valvesoftware.Steam/issues/252) |
-| Xcom 2 | **Y** | nvidia-381-22 | @sousuke88 | Perfect |
+| XCOM 2 | **Y** | nvidia-381-22 | @sousuke88 | Perfect |
 | XCOM 2 | **Y** | amdgpu | @espadav8 | ~~Loads and runs and technically could be played but frame rates are so low that it's basically unplayable~~ Turned out to be an issue with a (or few) that I had installed. Running the game with all mods disabled and game plays perfectly |
 | XCOM 2 + WotC | **Y** | amdgpu | @vinzv | Perfect, even with some mods enabled |
 | Yooka-Laylee | **Y** | intel | @jjardon |
