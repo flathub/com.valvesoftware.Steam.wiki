@@ -146,6 +146,7 @@ Nvidia users can get the driver version from flatpak --gl-drivers. Intel/AMD use
 | [Two Point Hospital](https://store.steampowered.com/app/535930/Two_Point_Hospital/) | **Y** | nvidia-410-78 | @har9862 | Perfect |
 | [Unturned](https://store.steampowered.com/app/304930/Unturned/) | **Y** | nvidia-381-22 | @mople71 | |
 | [Valheim](https://store.steampowered.com/app/892970/Valheim/) | **Y** | amdgpu | @AsciiWolf | Perfect |
+| [War Thunder](https://store.steampowered.com/app/236390/War_Thunder/) | **Y** | amdgpu | @julianbarg | Flawless |
 | [Wasteland 2: Directors Cut](https://store.steampowered.com/app/240760/Wasteland_2_Directors_Cut/) | **Y** | nvidia-390-87, amdgpu | @good-old-music, @moviuro | |
 | [World of Goo](https://store.steampowered.com/app/22000/World_of_Goo/) | **Y** | nvidia-381-22, intel | @mople71, @jurf | |
 | [Worms W.M.D](https://store.steampowered.com/app/327030/Worms_WMD/) | **Y** | intel | i84c0re | [#252](https://github.com/flathub/com.valvesoftware.Steam/issues/252) |
