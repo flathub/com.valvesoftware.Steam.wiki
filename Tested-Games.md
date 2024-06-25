@@ -127,7 +127,7 @@ Nvidia users can get the driver version from flatpak --gl-drivers. Intel/AMD use
 | [SpeedRunners](https://store.steampowered.com/app/207140/SpeedRunners/) | **Y** | intel | @jjardon | |
 | [Splitgate](https://store.steampowered.com/app/677620/Splitgate/) | **Y** | amdgpu | @AsciiWolf | Perfect |
 | [StarConflict](https://store.steampowered.com/app/212070/Star_Conflict/)| **Partial**| intel| @akosiaris| Game crashes after having reached a certain level and trying to play other than the basic missions |
-| [Stellaris](https://store.steampowered.com/app/281990/Stellaris/) | **Y** | intel, amdgpu | @dal00,@moviuro | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable; must set Stellaris' game window to be "windowed" |
+| [Stellaris](https://store.steampowered.com/app/281990/Stellaris/) | **Y** | intel, amdgpu | @dal00, @moviuro, @asreich | Looks good in wayland, but had to apply [this workaround](https://steamcommunity.com/app/281990/discussions/0/343786746017226870/) // OK on Xorg, but fullscreen on bspwm is unstable; must set Stellaris' game window to be "windowed" // No problems on Wayland Fullscreen |
 | [Sven Co-op](https://store.steampowered.com/app/225840/Sven_Coop/) | **Y** | intel | @XenoBino | Perfect |
 | [SUNLESS SEA](https://store.steampowered.com/app/304650/SUNLESS_SEA/) | **Y** | amdgpu | sat3ll | |
 | [Super Meat Boy](https://store.steampowered.com/app/40800/Super_Meat_Boy/) | **Y** | nvidia-381-22 | @mople71 | |
