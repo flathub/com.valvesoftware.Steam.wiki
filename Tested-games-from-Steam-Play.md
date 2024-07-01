@@ -26,6 +26,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | [Grand Theft Auto: San Andreas](https://store.steampowered.com/app/12120/Grand_Theft_Auto_San_Andreas) | **Y** | Intel/AMD | Proton | @LeandoStanger | Playable **NOTE:** Only with Proton 3.7 |
 | [Guild Wars 2](https://store.steampowered.com/app/1284210/Guild_Wars_2/) | **Y** | AMD | Proton | @AsciiWolf | Perfect |
 | [Horse Farm](https://store.steampowered.com/app/821670/Horse_Farm/) | **Y** | Intel/AMD | Proton | @LeandoStanger | Perfect |
+| [Hunt: Showdown](https://store.steampowered.com/app/594650/Hunt_Showdown/) | **Y** | AMD | Proton | @shoobinger | Perfect |
 | [Kingdom Come: Deliverance](https://store.steampowered.com/app/379430/Kingdom_Come_Deliverance/) | **Y** | AMD | Proton | @AsciiWolf | Perfect |
 | [League of Pirates](https://store.steampowered.com/app/719720/League_of_Pirates/) | **Y** | Intel/AMD | Proton | @LeandoStanger | Perfect |
 | [Left 4 Dead](https://store.steampowered.com/app/500/Left_4_Dead/) | **Y** | Intel/AMD | Proton | @LeandoStanger | Perfect |
