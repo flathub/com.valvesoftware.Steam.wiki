@@ -155,8 +155,8 @@ Nvidia users can get the driver version from flatpak --gl-drivers. Intel/AMD use
 | [Zen Bound 2](https://store.steampowered.com/app/61600/Zen_Bound_2/) | **Y** | | @feaneron | |
 | [POSTAL 2](https://store.steampowered.com/app/223470/POSTAL_2/) |**Y**|Intel| @LeandoStanger| Perfect |
 | [The Long Dark](https://store.steampowered.com/app/305620/The_Long_Dark/) | **Y** | Nvidia | @LLNet | Perfect |
-| [Satisfactory] (https://store.steampowered.com/app/526870/Satisfactory/) | **Y** | amdgpu | @hannescam | Perfect |
-| [Subnautica Below Zero] (https://store.steampowered.com/app/848450/Subnautica_Below_Zero/) | **Y** | amdgpu | @hannescam | Perfect |
-| [Factorio] (https://store.steampowered.com/app/427520/Factorio/) | **Y** | amdgpu | @hannescam | Perfect |
-| [Dyson Sphere Program] (https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/) | **Y** | amdgpu | @hannescam | Perfect |
-| [Planet Crafter] (https://store.steampowered.com/app/1284190/The_Planet_Crafter/) | **Y** | amdgpu | @hannescam | Perfect |
+| [Satisfactory](https://store.steampowered.com/app/526870/Satisfactory/) | **Y** | amdgpu | @hannescam | Perfect |
+| [Subnautica Below Zero](https://store.steampowered.com/app/848450/Subnautica_Below_Zero/) | **Y** | amdgpu | @hannescam | Perfect |
+| [Factorio](https://store.steampowered.com/app/427520/Factorio/) | **Y** | amdgpu | @hannescam | Perfect |
+| [Dyson Sphere Program](https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/) | **Y** | amdgpu | @hannescam | Perfect |
+| [Planet Crafter](https://store.steampowered.com/app/1284190/The_Planet_Crafter/) | **Y** | amdgpu | @hannescam | Perfect |
