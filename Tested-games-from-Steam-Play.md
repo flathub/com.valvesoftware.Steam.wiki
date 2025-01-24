@@ -40,6 +40,7 @@ Nvidia users can get the driver version from `flatpak --gl-drivers`. Intel/AMD u
 | [NieR:Automata™](https://store.steampowered.com/app/524220/NieRAutomata/) | **Y** | AMD | Proton | @sat3ll | Perfect |
 | [Old School RuneScape](https://store.steampowered.com/app/1343370/Old_School_RuneScape/) | **Y** | nvidia-515-57 | Proton | @overwatcheddude | Perfect |
 | [PRO EVOLUTION SOCCER 2018](https://store.steampowered.com/app/592580/PRO_EVOLUTION_SOCCER_2018/) | **Y** | AMD | Proton | @pablodav | Perfect on a window |
+| [Middle-earth: Shadow of War](https://store.steampowered.com/app/356190/Middleearth_Shadow_of_War) | **N** | NVIDIA | Proton | @RustoMCSpit | This game can't interpret how big your screen is and it will instead output "no data" and scale your resolution to the "recommended resolution" of 960x540.|
 | [SOULCALIBUR VI](https://store.steampowered.com/app/544750/SOULCALIBUR_VI/) | **Y** | Nvidia | Proton | @HugLifeTiZ | Requires Proton 5.13 or higher via community build |
 | [STEINS;GATE](https://store.steampowered.com/app/412830/STEINSGATE/) | **Y** | nvidia-465-31 | Proton | @drwhattheheck | Runs with Proton 3.16 and Proton 5.0, but crashes if using the [Steam Improvement Patch](http://sonome.dareno.me/projects/sghd.html) |
 | [Snowrunner](https://store.steampowered.com/app/1465360/SnowRunner/) | **Y** | AMD | Proton | @NicolasCARPi | Works perfectly out of the box, with controller support |
