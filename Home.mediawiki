@@ -1,7 +1,7 @@
 __TOC__
 
 == App starts slower than native ==
-You can run `flatpak override --user --system-talk-name=org.freedesktop.NetworkManager com.valvesoftware.Steam` to allow app access to NetworkManager. Note that it means Steam has access to your WiFi and potential VPN secrets. Latter means any privacy VPN can be permanently broken.
+You can run <code>flatpak override --user --system-talk-name=org.freedesktop.NetworkManager com.valvesoftware.Steam</code> to allow app access to NetworkManager. Note that it means Steam has access to your WiFi and potential VPN secrets. Latter means any privacy VPN can be permanently broken.
 
 == Steam Play games do not start for me ==
 Steam Play uses the Proton compatibility tool to run Windows games on Linux. Current Proton versions (as well as the latest Steam Linux Runtime) use a runtime container called pressure-vessel, which requires a fairly new version of Flatpak and a kernel that allows unprivileged user namespaces. If your system lacks either of those things, you have a few options:
