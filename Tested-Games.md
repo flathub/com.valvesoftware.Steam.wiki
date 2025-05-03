@@ -133,7 +133,7 @@ Nvidia users can get the driver version from flatpak --gl-drivers. Intel/AMD use
 | [Super Meat Boy](https://store.steampowered.com/app/40800/Super_Meat_Boy/) | **Y** | nvidia-381-22 | @mople71 | |
 | [Super Time Force Ultra](https://store.steampowered.com/app/250700/Super_Time_Force_Ultra/) | **Y** | intel | @jurf | |
 | [Surviving Mars](https://store.steampowered.com/app/464920/Surviving_Mars/) | **Y** | nvidia-410-78 | @har9862 | Perfect |
-| [Team Fortress 2](https://store.steampowered.com/app/440/Team_Fortress_2/) | **Y** | nvidia-381-22, nvidia-515-57 | @mople71, @overwatcheddude | |
+| [Team Fortress 2](https://store.steampowered.com/app/440/Team_Fortress_2/) | **Y** | nvidia-381-22, nvidia-515-57 nvidia-570-144 | @mople71, @overwatcheddude @ShaunRoselt | Perfect |
 | [Terraria](https://store.steampowered.com/app/105600/Terraria/) | **Y** | nvidia-381-22 | @mople71 | |
 | [The Talos Principle](https://store.steampowered.com/app/257510/The_Talos_Principle/) | **Y** | amdgpu | sat3ll, @asreich | Perfect |
 | [This War of Mine](https://store.steampowered.com/app/282070/This_War_of_Mine/) | **Y** | amdgpu | @asreich | Perfect |
