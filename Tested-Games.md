@@ -34,6 +34,7 @@ Nvidia users can get the driver version from flatpak --gl-drivers. Intel/AMD use
 | [Broforce](https://store.steampowered.com/app/274190/Broforce/) | **Y**, **Y** (nvidia) | intel, nvidia-390-77 | @lexruee, Pshemas | |
 | [Broforce](https://store.steampowered.com/app/274190/Broforce/) | **N** | amdgpu | gerry | Doesn't Open ``Error in `./Broforce.x86_64': free(): invalid size: 0x00007fac8fd5e520`` |
 | [Broken Sword 5 - the Serpent's Curse](https://store.steampowered.com/app/262940/Broken_Sword_5__the_Serpents_Curse/) | **Y** | amdgpu | @AsciiWolf | Perfect |
+| [Buckshot Roulette](https://store.steampowered.com/app/2835570/Buckshot_Roulette/) | **Y** | nvidia-595.84 | todd | Perfect |
 | [The Cave](https://store.steampowered.com/app/221810/The_Cave/) | **Y** | amdgpu | gerry | Perfect |
 | [Chaos Reborn](https://store.steampowered.com/app/319050/Chaos_Reborn/) | **N** | amdgpu | gerry | Doesn't Open `Unable to preload the following plugins: ScreenSelector.so` |
 | [Cities: Skylines](https://store.steampowered.com/app/255710/Cities_Skylines/) | **N**,  **Y** (nvidia) | amdgpu, nvidia-396-24 | gerry, Pshemas | Doesn't Open ``*** Error in `./Cities.x64': munmap_chunk(): invalid pointer: 0x00007f32f38e8170 ***``. Perfect on Nvidia 396.24 (OpenSUSE Leap15) |
