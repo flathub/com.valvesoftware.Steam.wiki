@@ -73,12 +73,12 @@ This can be fixed by allowing Steam access to the folder '''containing''' <code>
 
 == I want to add external disk for Steam libraries ==
 === Using Flatseal===
-You can use Flatseal to change filesystem permissions to allow Steam to see your drive. (https://flathub.org/apps/com.github.tchx84.Flatseal). Add your drive by going to Flatseal -> Steam -> "Filesystem" section -> Other files -> Enter /path/to/mountpoint/:create
+You can use Flatseal to change filesystem permissions to allow Steam to see your drive. (https://flathub.org/apps/com.github.tchx84.Flatseal). Add your drive by going to Flatseal -> Steam -> "Filesystem" section -> Other files -> Enter /path/to/mountpoint/
 
 === Using the terminal ===
 Alternatively, you can do it on the terminal. Do this by mounting the disk outside your home, then using:
 
-    flatpak override --user --filesystem=/path/to/mountpoint:create com.valvesoftware.Steam
+    flatpak override --user --filesystem=/path/to/mountpoint com.valvesoftware.Steam
 
 to expose the disk to Flatpak. Then directly in Steam add the other location as library. (https://support.steampowered.com/kb_article.php?ref=7418-YUBN-8129) Exposing real user home to this application is not safe and the application tries hard not to run in that scenario to avoid breaking your home directory.
 
