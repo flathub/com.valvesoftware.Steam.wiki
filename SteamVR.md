@@ -12,6 +12,14 @@ sudo setcap CAP_SYS_NICE+eip ~/.var/app/com.valvesoftware.Steam/data/Steam/steam
 
 This command is supposed to be run by SteamVR, but due to the lack of sudo access within the Flatpak sandbox, it must be run outside of the Flatpak sandbox. After running the command, run SteamVR once then close it.
 
+#### Steam Frame Wireless Adapter and Steam Link Wired on Meta Quest 
+
+If you want to use Steam Remote Play over USB or with the Steam Frame Wireless Adapter, you need to give Steam permissions to NetworkManager. 
+
+```
+flatpak override --user --system-talk-name=org.freedesktop.NetworkManager com.valvesoftware.Steam
+```
+
 ### SteamVR issues
 
 If you have issues with SteamVR, you can run Steam in a terminal to have more logs. 
