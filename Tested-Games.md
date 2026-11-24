@@ -103,7 +103,7 @@ Nvidia users can get the driver version from flatpak --gl-drivers. Intel/AMD use
 | [Opus Magnum](https://store.steampowered.com/app/558990/Opus_Magnum/) | **Y** | intel | @pablox-cl | Perfect |
 | [Outland](https://store.steampowered.com/app/305050/Outland/) | **Y** | intel | @jjardon | |
 | [Overcooked! 2](https://store.steampowered.com/app/728880/Overcooked_2/) | **Y** | intel | @jjardon | |
-| [Oxygen Not Included](https://store.steampowered.com/app/457140/Oxygen_Not_Included/) | **N** | amdgpu | @sandorex | Freezes the system on world creation/load while spamming journal about errors `[drm:amdgpu_job_timedout [amdgpu]] *ERROR* ring gfx timeout, but soft recovered` |
+| [Oxygen Not Included](https://store.steampowered.com/app/457140/Oxygen_Not_Included/) | **N** (amdgpu), **Y** (nvidia) | amdgpu, nvidia-550-163-01 | @sandorex, @edysli | Freezes the system on world creation/load while spamming journal about errors `[drm:amdgpu_job_timedout [amdgpu]] *ERROR* ring gfx timeout, but soft recovered` |
 | [Papers, Please](https://store.steampowered.com/app/239030/Papers_Please/) | **Y** | intel | @lollofra | Perfect |
 | [Path of Exile](https://store.steampowered.com/app/238960/Path_of_Exile/) | **Y** | intel, amdgpu | @henfen, @moviuro | Perfect |
 | [Planetary Annihilation: TITANS](https://store.steampowered.com/app/386070/Planetary_Annihilation_TITANS/) | **N** | intel | @pablox-cl | Throws error code basil, even when the integrity is checked as suggested by their FAQ. |
